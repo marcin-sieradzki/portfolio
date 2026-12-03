@@ -1,7 +1,7 @@
 "use client";
 
 /* The project modals (each a drawing and its copy) are not part of the first load: phones would download and parse
-   all eight drawings before anyone opens one. Each is its own chunk, fetched when its card scrolls near the screen
+   every drawing before anyone opens one. Each is its own chunk, fetched when its card scrolls near the screen
    (on idle) or, at the latest, when the modal opens. */
 import { Component, Fragment, Suspense, use, type ComponentType, type ReactNode } from "react";
 import { useT } from "@/i18n/LocaleProvider";
@@ -12,6 +12,7 @@ const LOADERS: Record<ProjectId, () => Promise<ComponentType>> = {
   "grundfos-ds": () => import("./CaseGrundfos").then((m) => m.CaseGrundfos),
   "maersk-ds": () => import("./CaseMaerskDesignSystem").then((m) => m.CaseMaerskDesignSystem),
   "perron-mylder": () => import("./CasePerronMylder").then((m) => m.CasePerronMylder),
+  "market-view": () => import("./CaseMarketView").then((m) => m.CaseMarketView),
   schedules: () => import("./CaseSchedules").then((m) => m.CaseSchedules),
   vendor: () => import("./CaseVendorMasterData").then((m) => m.CaseVendorMasterData),
   factory: () => import("./CaseSoftwareFactory").then((m) => m.CaseSoftwareFactory),

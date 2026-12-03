@@ -33,6 +33,7 @@ export const AGENTS = {
   docs: { name: "Docs Author", color: "var(--site-color-accent-cyan)" },
   research: { name: "Researcher", color: "var(--site-color-accent-purple)" },
   capture: { name: "Source Capture", color: "var(--site-color-accent-blue)" },
+  perf: { name: "Profiler", color: "var(--site-color-accent-red)" },
 } as const;
 export type AgentKey = keyof typeof AGENTS;
 
@@ -42,7 +43,15 @@ export type AgentKey = keyof typeof AGENTS;
    sweep   the review line: it runs down or across the card, with this agent on it
    cursors who each cursor in build.curs is, and on which side of the pointer its name tag sits */
 export type ProjectId =
-  "studio" | "grundfos-ds" | "maersk-ds" | "perron-mylder" | "schedules" | "vendor" | "factory" | "vml-map";
+  | "studio"
+  | "grundfos-ds"
+  | "maersk-ds"
+  | "perron-mylder"
+  | "market-view"
+  | "schedules"
+  | "vendor"
+  | "factory"
+  | "vml-map";
 export interface WorkProject {
   id: ProjectId;
   name: string;
@@ -233,6 +242,52 @@ export const PROJECTS: WorkProject[] = [
           path: [
             [3, "70%", "34%"],
             [4, "52%", "48%"],
+          ],
+        },
+      ],
+      sweep: 7,
+    },
+  },
+  {
+    id: "market-view",
+    name: "Live market view",
+    kicker: "Own time · 2026",
+    body: "A live crypto market view, built to show rendering performance in a trading UI: a candlestick chart drawn by hand on canvas, an order book batched per animation frame, and Replay at 1x, 5x and 20x. The market runs in a Web Worker; the main thread only paints.",
+    chips: ["no chart library", "Web Worker", "WCAG 2.2 AA"],
+    links: [
+      { href: "https://market.marcinsieradzki.com", label: "Open the market view" },
+      { href: "https://github.com/marcin-sieradzki/live-market-view", label: "GitHub" },
+    ],
+    lead: "perf",
+    sweep: { dir: "down", agent: "test" },
+    cursors: [
+      { agent: "perf", side: "right" },
+      { agent: "code", side: "left" },
+    ],
+    build: {
+      n: 9,
+      color: "var(--site-color-accent-red)",
+      shell: ["wipe", 1],
+      parts: { b: ["fade", 7], k: ["fade", 2], h: ["type", 3], p: ["wipe", 4], c: ["pop", 5], x: ["slide", 6] },
+      drag: 0,
+      curs: [
+        {
+          show: 1,
+          hide: 99,
+          path: [
+            [1, "70%", "30%"],
+            [3, "46%", "20%"],
+            [5, "28%", "74%"],
+            [6, "40%", "88%"],
+            [9, "56%", "calc(100% - 20px)"],
+          ],
+        },
+        {
+          show: 2,
+          hide: 6,
+          path: [
+            [2, "10%", "46%"],
+            [4, "60%", "52%"],
           ],
         },
       ],

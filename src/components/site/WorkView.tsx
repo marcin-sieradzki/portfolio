@@ -3,7 +3,7 @@ import { Fragment, type ReactNode } from "react";
 import { CaseBody } from "./cases/load";
 import type { WorkVals } from "./Work";
 import { useT } from "@/i18n/LocaleProvider";
-import { PROJECTS } from "@/lib/works";
+import { AGENTS, PROJECTS } from "@/lib/works";
 import { WorkCard } from "./WorkCard";
 import { MotionToggle } from "./MotionToggle";
 
@@ -109,7 +109,8 @@ export function WorkView({ v, children }: { v: WorkVals; children?: ReactNode })
               ))}
             </span>
             <span className="wk-agents">
-              <span style={{ color: "var(--perron-color-text-primary)" }}>8</span> {t("agents")}
+              <span style={{ color: "var(--perron-color-text-primary)" }}>{Object.keys(AGENTS).length}</span>{" "}
+              {t("agents")}
             </span>
             <span
               aria-hidden="true"
@@ -128,7 +129,8 @@ export function WorkView({ v, children }: { v: WorkVals; children?: ReactNode })
               >
                 {v.worksCount}
               </span>
-              <span style={{ color: "var(--perron-color-text-primary)" }}> / 8</span> {t("projects built")}
+              <span style={{ color: "var(--perron-color-text-primary)" }}> / {PROJECTS.length}</span>{" "}
+              {t("projects built")}
             </span>
             <span
               aria-hidden="true"

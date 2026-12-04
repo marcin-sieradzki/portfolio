@@ -500,4 +500,48 @@ export const pl: Record<string, string> = {
     "lat dostarczania systemów produkcyjnych dla dużych organizacji",
   "{agent} · queued": "{agent} · w kolejce",
   "© 2026 Marcin Sieradzki · Copenhagen": "© 2026 Marcin Sieradzki · Kopenhaga",
+  "A trading screen for BTC-USD. Candles and volume on a chart drawn by hand, a live price line and a crosshair; an order book whose levels flash as their size changes; a Replay bar set to 20x; and a strip below where the Web Worker hands the main thread one update per frame.":
+    "Ekran tradingowy dla BTC-USD. Świece i wolumen na wykresie rysowanym ręcznie, linia bieżącej ceny i celownik; arkusz zleceń, którego poziomy błyskają, gdy zmienia się ich wielkość; pasek powtórki ustawiony na 20x; a pod spodem pasek, na którym Web Worker przekazuje wątkowi głównemu jedną aktualizację na klatkę.",
+  "Order book": "Arkusz zleceń",
+  Trades: "Transakcje",
+  Depth: "Głębokość",
+  Replay: "Powtórka",
+  "one update per frame": "jedna aktualizacja na klatkę",
+  "Main thread paints": "Wątek główny rysuje",
+  Price: "Cena",
+  Size: "Wielkość",
+  Spread: "Spread",
+  Frame: "Klatka",
+  "msgs/s": "wiad./s",
+  "A trading screen: candles drawn on canvas, an order book that flashes as levels change, and Replay at 20x. The worker sends one update per frame, and the main thread only paints.":
+    "Ekran tradingowy: świece rysowane na canvasie, arkusz zleceń, który błyska przy zmianie poziomów, i powtórka w tempie 20x. Worker wysyła jedną aktualizację na klatkę, a wątek główny tylko rysuje.",
+  "Live market view": "Widok rynku na żywo",
+  "A trading screen that stays smooth while the market changes many times a second.":
+    "Ekran tradingowy, który działa płynnie, choć rynek zmienia się wiele razy na sekundę.",
+  "A live crypto market view, built to show rendering performance in a trading UI. A candlestick chart drawn by hand on canvas, with pan, zoom, crosshair and volume; an order book, trades and a depth chart on Coinbase's public feed; Replay of the last 5 minutes at 1x, 5x and 20x; and a status bar with FPS, frame time and messages per second. Dark and light, WCAG 2.2 AA. Built solo with coding agents.":
+    "Widok rynku kryptowalut na żywo, zbudowany, by pokazać wydajność renderowania w interfejsie tradingowym. Wykres świecowy rysowany ręcznie na canvasie, z przesuwaniem, przybliżaniem, celownikiem i wolumenem; arkusz zleceń, transakcje i wykres głębokości na publicznym strumieniu Coinbase; powtórka ostatnich 5 minut w tempie 1x, 5x i 20x; oraz pasek stanu z FPS, czasem klatki i liczbą wiadomości na sekundę. Ciemny i jasny motyw, WCAG 2.2 AA. Zbudowany samodzielnie z agentami kodującymi.",
+  "How it stays smooth": "Skąd ta płynność",
+  "The market lives in a Web Worker": "Rynek żyje w Web Workerze",
+  "The socket, the parsing and the market state run off the main thread. The main thread only paints.":
+    "Socket, parsowanie i stan rynku działają poza wątkiem głównym. Wątek główny tylko rysuje.",
+  "One pull per frame": "Jedno pobranie na klatkę",
+  "Once per animation frame the view asks the worker what changed and gets just that, so a burst of messages becomes one paint, never a queue.":
+    "Raz na klatkę animacji widok pyta workera, co się zmieniło, i dostaje tylko to. Seria wiadomości staje się jednym rysowaniem, nigdy kolejką.",
+  "Painted outside React": "Rysowane poza Reactem",
+  "Painters write straight into two stacked canvases and into the order book cells that changed. React renders only the shell around them.":
+    "Rysowniki piszą wprost do dwóch nałożonych canvasów i do tych komórek arkusza zleceń, które się zmieniły. React renderuje tylko otoczkę wokół nich.",
+  "Replay on the same code": "Powtórka na tym samym kodzie",
+  "Replay plays the recorded events through a second market state, the same code as live, while live keeps running underneath.":
+    "Powtórka odtwarza nagrane zdarzenia przez drugi stan rynku, tym samym kodem co na żywo, a rynek na żywo dalej działa pod spodem.",
+  "Measured, not guessed": "Zmierzone, nie zgadywane",
+  "Stress mode plays a recording at up to 50x its message rate, with a switch that puts each of these changes back to its before.":
+    "Tryb stresu odtwarza nagranie nawet 50 razy szybciej niż przychodziły wiadomości, a przełącznik cofa każdą z tych zmian do stanu sprzed niej.",
+  "chart libraries": "bibliotek wykresów",
+  markets: "rynki",
+  "stress load": "obciążenie w trybie stresu",
+  "architecture decisions": "decyzji architektonicznych",
+  "Open the market view": "Otwórz widok rynku",
+  "A live crypto market view, built to show rendering performance in a trading UI: a candlestick chart drawn by hand on canvas, an order book batched per animation frame, and Replay at 1x, 5x and 20x. The market runs in a Web Worker; the main thread only paints.":
+    "Widok rynku kryptowalut na żywo, zbudowany, by pokazać wydajność renderowania w interfejsie tradingowym: wykres świecowy rysowany ręcznie na canvasie, arkusz zleceń aktualizowany raz na klatkę animacji i powtórka w tempie 1x, 5x i 20x. Rynek działa w Web Workerze, a wątek główny tylko rysuje.",
+  "no chart library": "bez biblioteki wykresów",
 };

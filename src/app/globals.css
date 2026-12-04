@@ -231,6 +231,27 @@ a:hover {
     opacity: 0;
   }
 }
+/* The live market view: the forming candle grows and shrinks, and an order book level flashes when its size jumps. */
+@keyframes csCandle {
+  from {
+    transform: scaleY(0.6);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes csFlash {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  6% {
+    opacity: 0.5;
+  }
+  22% {
+    opacity: 0;
+  }
+}
 @keyframes csDraw {
   0% {
     stroke-dashoffset: 320;

@@ -30,7 +30,7 @@ export function CasePerronMylder() {
               preserveAspectRatio="xMidYMid slice"
               role="img"
               aria-label={t(
-                "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 280 tokens, 54 components, 14 patterns and 4 languages.",
+                "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 284 tokens, 54 components, 14 patterns and 4 languages.",
               )}
               style={{ display: "block", width: "100%", height: "100%" }}
             >
@@ -746,7 +746,7 @@ export function CasePerronMylder() {
                 fontWeight="600"
                 style={{ fill: "var(--site-color-accent-yellow)" }}
               >
-                280
+                284
               </text>
               <rect
                 x="713"
@@ -1411,7 +1411,7 @@ export function CasePerronMylder() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  280
+                  284
                 </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>

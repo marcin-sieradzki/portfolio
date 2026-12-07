@@ -900,7 +900,7 @@ export function CaseGdsStudio() {
                 }}
               >
                 {t(
-                  "A desktop app where a designer writes a brief and an AI agent builds a working React prototype from real design system components and tokens, with its output streamed live. Designers take prototypes to stakeholder reviews without an engineer in the loop.",
+                  "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks each result. Designers refine prototypes in a Figma-like workspace (infinite canvas, click an element and the agent edits just that, layers, properties, versions) and share them with clients.",
                 )}
               </p>
             </section>
@@ -1178,12 +1178,12 @@ export function CaseGdsStudio() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  150
+                  {t("About 500")}
                 </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>
                 <dt style={{ fontSize: "13.5px", lineHeight: "1.4", color: "var(--perron-color-text-secondary)" }}>
-                  {t("designers in the pilot")}
+                  {t("designers use it")}
                 </dt>
                 <dd
                   style={{
@@ -1192,7 +1192,7 @@ export function CaseGdsStudio() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  {t("About 20")}
+                  {t("20 to 25")}
                 </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>

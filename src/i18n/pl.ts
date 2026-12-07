@@ -8,14 +8,14 @@ export const pl: Record<string, string> = {
   "/ Selected work": "/ Wybrane projekty",
   "1,100+": "1100+",
   "1. Codebase": "1. Kod",
-  "150 prototypes built": "150 zbudowanych prototypów",
+  "around 500 prototypes": "około 500 prototypów",
   "2 brand builds · every view embeddable": "2 wersje marek · każdy widok do osadzenia",
   "2 fix rounds": "2 poprawki",
   "2,600+": "2600+",
   "2. Static analysis": "2. Analiza statyczna",
   "2025 to now": "od 2025",
   "22 components merged": "22 komponenty scalone",
-  "280 tokens": "280 tokenów",
+  "284 tokens": "284 tokenów",
   "3 densities": "3 gęstości",
   "3. Verification": "3. Weryfikacja",
   "35% smaller bundles": "bundle mniejsze o 35%",
@@ -25,7 +25,7 @@ export const pl: Record<string, string> = {
   "5 colours, 5 brands": "5 kolorów, 5 marek",
   "5. Human review": "5. Review człowieka",
   "54 components": "54 komponenty",
-  "6+ years at": "6+ lat w firmach",
+  "7 years at": "7 lat w firmach",
   "65 components": "65 komponentów",
   "65 in the system": "65 w systemie",
   "70 components": "70 komponentów",
@@ -37,15 +37,15 @@ export const pl: Record<string, string> = {
     "Rejestr komponentów i rejestr tokenów, z których narzędzia i agenci mogą odczytać, co istnieje.",
   "A container ship at night. Its hull reads One token source and it carries 70 containers in five colours, one for each component and brand.":
     "Kontenerowiec nocą. Na kadłubie napis Jedno źródło tokenów, a na pokładzie 70 kontenerów w pięciu kolorach, po jednym na każdy komponent i markę.",
-  "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 280 tokens, 54 components, 14 patterns and 4 languages.":
-    "Przekrój przez Kopenhagę nocą: S-tog na wiadukcie, żółty autobus na ulicy i metro na peronie poniżej. Każdy pojazd ma znacznik pozycji, który mówi, jak świeża jest, a tablica odjazdów pokazuje 280 tokenów, 54 komponenty, 14 wzorców i 4 języki.",
+  "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 284 tokens, 54 components, 14 patterns and 4 languages.":
+    "Przekrój przez Kopenhagę nocą: S-tog na wiadukcie, żółty autobus na ulicy i metro na peronie poniżej. Każdy pojazd ma znacznik pozycji, który mówi, jak świeża jest, a tablica odjazdów pokazuje 284 tokeny, 54 komponenty, 14 wzorców i 4 języki.",
   "A cut through Copenhagen. S-tog, bus and metro each carry a marker that says how fresh the position is. The departure board lists what Perron ships.":
     "Przekrój przez Kopenhagę. S-tog, autobus i metro mają znaczniki, które mówią, jak świeża jest ich pozycja. Tablica odjazdów pokazuje, co zawiera Perron.",
   "A designer describes the UI in plain words.": "Projektant opisuje UI zwykłymi słowami.",
-  "A desktop app where a designer writes a brief and an AI agent builds a working React prototype from real design system components and tokens, with its output streamed live. Designers take prototypes to stakeholder reviews without an engineer in the loop.":
-    "Aplikacja desktopowa, w której projektant pisze brief, a agent AI buduje działający prototyp w React z prawdziwych komponentów i tokenów design systemu, strumieniując wynik na żywo. Projektanci pokazują prototypy interesariuszom bez udziału inżyniera.",
-  "A desktop app where a designer writes a brief and an AI agent builds a working React prototype from real design system components and tokens. It also connects to the company's RAG and its customer feedback platform. Designers take prototypes to stakeholder reviews without an engineer in the loop.":
-    "Aplikacja desktopowa, w której projektant pisze brief, a agent AI buduje działający prototyp w React z prawdziwych komponentów i tokenów design systemu. Łączy się też z firmowym RAG-iem i platformą opinii klientów. Projektanci pokazują prototypy interesariuszom bez udziału inżyniera.",
+  "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks each result. Designers refine prototypes in a Figma-like workspace (infinite canvas, click an element and the agent edits just that, layers, properties, versions) and share them with clients.":
+    "Aplikacja desktopowa, w której projektant opisuje ekran, a pętla wielu agentów buduje działający prototyp w React z prawdziwych komponentów i tokenów design systemu. Każdy wynik sprawdza agent recenzent, który nigdy nie widzi promptu. Projektanci dopracowują prototypy w przestrzeni roboczej podobnej do Figmy (nieskończone płótno, kliknięcie elementu, żeby agent zmienił tylko jego, warstwy, właściwości, wersje) i udostępniają je klientom.",
+  "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks the result. Designers refine it in a Figma-like workspace and share prototypes with clients. It also connects to the company's RAG and its customer feedback platform.":
+    "Aplikacja desktopowa, w której projektant opisuje ekran, a pętla wielu agentów buduje działający prototyp w React z prawdziwych komponentów i tokenów design systemu. Wynik sprawdza agent recenzent, który nigdy nie widzi promptu. Projektanci dopracowują prototyp w przestrzeni roboczej podobnej do Figmy i udostępniają prototypy klientom. Łączy się też z firmowym RAG-iem i platformą opinii klientów.",
   "A developer on the system from its early days, with 2,600+ commits.":
     "Rozwijałem system od początku, mam w nim ponad 2600 commitów.",
   "A pump drawn as the agent: a brief and the design system flow in from the left, a system check with four passed checks sits on the outlet, a return pipe is marked 2 fix rounds, and a working prototype fills in on the right.":
@@ -78,7 +78,8 @@ export const pl: Record<string, string> = {
     "AGENCI BUDUJĄ · TESTY DECYDUJĄ · AGENCI BUDUJĄ · TESTY DECYDUJĄ ·",
   "AI agents": "Agenci AI",
   About: "O mnie",
-  "About 20": "Około 20",
+  "20 to 25": "20 do 25",
+  "About 500": "Około 500",
   Accessibility: "Dostępność",
   "Adoption audit": "Audyt wdrożenia",
   "Agent pipelines": "Potoki agentów",
@@ -198,8 +199,8 @@ export const pl: Record<string, string> = {
     "Rozmawiałem z biznesem o tym, co aplikacja ma robić, zamieniłem to w wymagania i ją zbudowałem: RESTful API, UI zestawów reguł i proces akceptacji.",
   "I took what the business needed from the app, turned it into requirements, and built it: the RESTful APIs and the UI on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.":
     "Zebrałem to, czego biznes potrzebował od aplikacji, zamieniłem to w wymagania i zbudowałem ją: RESTful API i UI na silniku reguł, który w trakcie działania decyduje, dla każdego kraju i podmiotu, jakie pola istnieją i jak są walidowane. Silnik delty pokazuje akceptującym dokładnie, co się zmieniło.",
-  "I'm a lead software engineer in Copenhagen with 6+ years of shipping production systems for large organisations.":
-    "Jestem lead software engineerem w Kopenhadze. Od ponad 6 lat dostarczam systemy produkcyjne dla dużych organizacji.",
+  "I'm a lead software engineer in Copenhagen with 7 years of shipping production systems for large organisations.":
+    "Jestem lead software engineerem w Kopenhadze. Od 7 lat dostarczam systemy produkcyjne dla dużych organizacji.",
   "I'm a lead software engineer in Copenhagen. I put AI agents into the software lifecycle and the design system, with checks and evals that make their work safe to ship.":
     "Jestem lead software engineerem w Kopenhadze. Wprowadzam agentów AI do cyklu wytwarzania oprogramowania i do design systemu, razem z testami i ewaluacjami, dzięki którym ich pracę można bezpiecznie wdrożyć.",
   "If you need AI agents in your software lifecycle, agents that run in production, a design system, or simply high-quality software, let's talk!":
@@ -402,7 +403,7 @@ export const pl: Record<string, string> = {
   Work: "Projekty",
   "Work build status": "Stan budowania projektów",
   "Your team?": "Twój zespół?",
-  "about 20 designers": "około 20 projektantów",
+  "20 to 25 designers": "20 do 25 projektantów",
   adoption: "wdrożenia",
   "adoption around 70%": "wdrożenie około 70%",
   agents: "agentów",
@@ -431,7 +432,7 @@ export const pl: Record<string, string> = {
   "cut small": "małe",
   "dashed: not in this ruleset": "przerywane: poza regułami",
   "delta · 2 changed": "delta · 2 zmiany",
-  "designers in the pilot": "projektantów w pilotażu",
+  "designers use it": "projektantów z niego korzysta",
   "each team deploys on its own": "każdy zespół wdraża samodzielnie",
   "eval cases, dev and holdout": "przypadków ewaluacyjnych, dev i holdout",
   "human review": "ocena ludzka",

@@ -70,8 +70,8 @@ export const PROJECTS: WorkProject[] = [
     id: "studio",
     name: "GDS Studio",
     kicker: "Grundfos · 2025 to now",
-    body: "A desktop app where a designer writes a brief and an AI agent builds a working React prototype from real design system components and tokens. It also connects to the company's RAG and its customer feedback platform. Designers take prototypes to stakeholder reviews without an engineer in the loop.",
-    chips: ["150 prototypes built", "about 20 designers", "my own idea"],
+    body: "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks the result. Designers refine it in a Figma-like workspace and share prototypes with clients. It also connects to the company's RAG and its customer feedback platform.",
+    chips: ["around 500 prototypes", "20 to 25 designers", "my own idea"],
     lead: "code",
     sweep: { dir: "down", agent: "visual" },
     cursors: [
@@ -206,7 +206,7 @@ export const PROJECTS: WorkProject[] = [
     name: "Perron + Mylder",
     kicker: "Own time · 2026",
     body: "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.",
-    chips: ["54 components", "280 tokens", "open source"],
+    chips: ["54 components", "284 tokens", "open source"],
     links: [
       { href: "https://mylder.marcinsieradzki.com/en", label: "Open Mylder" },
       { href: "https://perron.marcinsieradzki.com/", label: "Perron docs" },

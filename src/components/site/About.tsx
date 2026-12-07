@@ -45,7 +45,7 @@ export function About({ lang }: { lang: Locale }) {
             }}
           >
             {t(
-              "I'm a lead software engineer in Copenhagen with 6+ years of shipping production systems for large organisations.",
+              "I'm a lead software engineer in Copenhagen with 7 years of shipping production systems for large organisations.",
             )}
           </p>
           <p

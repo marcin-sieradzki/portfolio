@@ -39,7 +39,7 @@ export function Hero({ lang }: { lang: Locale }) {
                 color: "var(--perron-color-text-secondary)",
               }}
             >
-              Lead Software Engineer · AI Engineer · Design Engineer
+              Lead Software Engineer · Full-stack · AI agents &amp; design systems
             </p>
             <h1
               style={{
@@ -157,7 +157,7 @@ export function Hero({ lang }: { lang: Locale }) {
                   color: "var(--perron-color-text-secondary)",
                 }}
               >
-                {t("6+ years at")}
+                {t("7 years at")}
               </span>
               <ul
                 style={{
@@ -217,7 +217,7 @@ export function Hero({ lang }: { lang: Locale }) {
                 fontVariantNumeric: "tabular-nums",
               }}
             >
-              6+
+              7
             </dd>
           </div>
           <div

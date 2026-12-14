@@ -506,9 +506,10 @@ html[data-motion="paused"] .cs-panel *::after {
   }
 }
 
-/* ---------- Theme toggle (ThemeToggle.tsx) ---------- */
-/* An icon button in the header. It shows the theme a press brings: the sun in the dark theme, the moon in the light. */
-.th-toggle {
+/* ---------- Theme toggle (ThemeToggle.tsx) and the GitHub link (Nav.tsx) ---------- */
+/* Round icon buttons in the header. The theme toggle shows the theme a press brings: the sun in the dark theme, the moon in the light. */
+.th-toggle,
+.nav-icon {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -526,11 +527,13 @@ html[data-motion="paused"] .cs-panel *::after {
     background-color 160ms ease,
     color 160ms ease;
 }
-.th-toggle:hover {
+.th-toggle:hover,
+.nav-icon:hover {
   background: var(--perron-color-surface-hover);
   color: var(--perron-color-text-primary);
 }
-.th-toggle:focus-visible {
+.th-toggle:focus-visible,
+.nav-icon:focus-visible {
   outline: 2px solid var(--perron-color-border-focus);
   outline-offset: 2px;
 }
@@ -542,7 +545,8 @@ html[data-motion="paused"] .cs-panel *::after {
   display: block;
 }
 @media (prefers-reduced-motion: reduce) {
-  .th-toggle {
+  .th-toggle,
+  .nav-icon {
     transition: none;
   }
 }

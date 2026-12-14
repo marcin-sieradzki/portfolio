@@ -327,6 +327,7 @@ export const pl: Record<string, string> = {
   Sun: "Nd",
   "Swipe sideways to see all of it.": "Przesuń w bok, aby zobaczyć całość.",
   "Switch to dark theme": "Włącz ciemny motyw",
+  "GitHub profile (opens in a new tab)": "Profil na GitHubie (otwiera się w nowej karcie)",
   "Switch to light theme": "Włącz jasny motyw",
   "System check": "Kontrola systemu",
   "System checks": "Kontrole systemu",

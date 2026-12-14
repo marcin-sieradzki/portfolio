@@ -391,6 +391,53 @@ export const PROJECTS: WorkProject[] = [
     },
   },
   {
+    id: "perron-mylder",
+    name: "Perron + Mylder",
+    kicker: "Own time · 2026",
+    body: "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.",
+    chips: ["54 components", "284 tokens", "open source"],
+    links: [
+      { href: "https://mylder.marcinsieradzki.com/en", label: "Open Mylder" },
+      { href: "https://perron.marcinsieradzki.com/", label: "Perron docs" },
+      { href: "https://github.com/marcin-sieradzki/perron", label: "GitHub" },
+    ],
+    lead: "capture",
+    sweep: { dir: "across", agent: "a11y" },
+    cursors: [
+      { agent: "capture", side: "left" },
+      { agent: "docs", side: "right" },
+    ],
+    build: {
+      n: 9,
+      color: "var(--site-color-accent-blue)",
+      shell: ["drop", 1],
+      parts: { b: ["fade", 7], k: ["slideR", 2], h: ["type", 3], p: ["fade", 4], c: ["drop", 5], x: ["slide", 6] },
+      drag: 0,
+      curs: [
+        {
+          show: 1,
+          hide: 99,
+          path: [
+            [1, "26%", "38%"],
+            [3, "44%", "20%"],
+            [5, "24%", "72%"],
+            [6, "40%", "86%"],
+            [9, "56%", "calc(100% - 20px)"],
+          ],
+        },
+        {
+          show: 3,
+          hide: 7,
+          path: [
+            [3, "70%", "34%"],
+            [4, "52%", "48%"],
+          ],
+        },
+      ],
+      sweep: 7,
+    },
+  },
+  {
     id: "factory",
     name: "Software factory",
     kicker: "Grundfos · 2025 to now",
@@ -438,53 +485,6 @@ export const PROJECTS: WorkProject[] = [
         },
       ],
       sweep: 6,
-    },
-  },
-  {
-    id: "perron-mylder",
-    name: "Perron + Mylder",
-    kicker: "Own time · 2026",
-    body: "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.",
-    chips: ["54 components", "284 tokens", "open source"],
-    links: [
-      { href: "https://mylder.marcinsieradzki.com/en", label: "Open Mylder" },
-      { href: "https://perron.marcinsieradzki.com/", label: "Perron docs" },
-      { href: "https://github.com/marcin-sieradzki/perron", label: "GitHub" },
-    ],
-    lead: "capture",
-    sweep: { dir: "across", agent: "a11y" },
-    cursors: [
-      { agent: "capture", side: "left" },
-      { agent: "docs", side: "right" },
-    ],
-    build: {
-      n: 9,
-      color: "var(--site-color-accent-blue)",
-      shell: ["drop", 1],
-      parts: { b: ["fade", 7], k: ["slideR", 2], h: ["type", 3], p: ["fade", 4], c: ["drop", 5], x: ["slide", 6] },
-      drag: 0,
-      curs: [
-        {
-          show: 1,
-          hide: 99,
-          path: [
-            [1, "26%", "38%"],
-            [3, "44%", "20%"],
-            [5, "24%", "72%"],
-            [6, "40%", "86%"],
-            [9, "56%", "calc(100% - 20px)"],
-          ],
-        },
-        {
-          show: 3,
-          hide: 7,
-          path: [
-            [3, "70%", "34%"],
-            [4, "52%", "48%"],
-          ],
-        },
-      ],
-      sweep: 7,
     },
   },
 ];

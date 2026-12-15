@@ -1,6 +1,6 @@
 /* Markup generated from the Version E prototype (Site-E-Face.dc.html) by scripts/dc-to-jsx. Edit it here freely: the generator was a one-off. */
 
-import type { Locale } from "@/i18n/config";
+import { LINKEDIN_URL, type Locale } from "@/i18n/config";
 import { translator } from "@/i18n/translate";
 
 export function About({ lang }: { lang: Locale }) {
@@ -71,7 +71,32 @@ export function About({ lang }: { lang: Locale }) {
             }}
           >
             {t(
-              "My own projects, Perron and Mylder, are public and built solo with coding agents, so you can see how I work.",
+              "My own projects, Perron, Mylder and the live market view, are public and built solo with coding agents, so you can see how I work.",
+            )}
+          </p>
+          <h3
+            style={{
+              margin: "8px 0 0",
+              fontFamily: "var(--perron-font-family-display)",
+              fontSize: "22px",
+              lineHeight: "1.2",
+              letterSpacing: "-0.02em",
+              fontWeight: "700",
+            }}
+          >
+            {t("What I'm looking for")}
+          </h3>
+          <p
+            style={{
+              margin: "0",
+              maxWidth: "640px",
+              fontSize: "16.5px",
+              lineHeight: "1.65",
+              color: "var(--perron-color-text-secondary)",
+            }}
+          >
+            {t(
+              "A senior or lead frontend role, where the interface has to be fast, accessible and built on a design system. I like owning a product area end to end, working closely with designers, and bringing coding agents into how a team ships.",
             )}
           </p>
         </div>
@@ -134,6 +159,43 @@ export function About({ lang }: { lang: Locale }) {
               </dt>
               <dd style={{ margin: "0", fontSize: "17px", lineHeight: "1.4", fontWeight: "600" }}>
                 {t("Bachelor in Web Development")}
+              </dd>
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+              <dt
+                style={{
+                  font: "600 12px/1.3 var(--perron-font-family-body)",
+                  letterSpacing: "0.88px",
+                  textTransform: "uppercase",
+                  color: "var(--perron-color-text-secondary)",
+                }}
+              >
+                {t("Open to")}
+              </dt>
+              <dd style={{ margin: "0", fontSize: "17px", lineHeight: "1.4", fontWeight: "600" }}>
+                {t("Senior and lead frontend roles, in Copenhagen or remote")}
+              </dd>
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+              <dt
+                style={{
+                  font: "600 12px/1.3 var(--perron-font-family-body)",
+                  letterSpacing: "0.88px",
+                  textTransform: "uppercase",
+                  color: "var(--perron-color-text-secondary)",
+                }}
+              >
+                {t("Elsewhere")}
+              </dt>
+              <dd style={{ margin: "0", fontSize: "17px", lineHeight: "1.4", fontWeight: "600" }}>
+                <span style={{ display: "flex", flexWrap: "wrap", gap: "4px 16px" }}>
+                  <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                  </a>
+                  <a href="https://github.com/marcin-sieradzki" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                  </a>
+                </span>
               </dd>
             </div>
           </dl>

@@ -19,3 +19,10 @@ export const OG_LOCALE: Record<Locale, string> = { en: "en_US", pl: "pl_PL" };
 
 /* The link preview image of each page (1200 x 630), drawn by scripts/og-image/render.mjs. */
 export const OG_IMAGE: Record<Locale, string> = { en: "/og/en.png", pl: "/og/pl.png" };
+
+/* The page of one project in a locale: /work/market-view, /pl/work/market-view. */
+export function workPath(lang: Locale, id: string) {
+  return (lang === DEFAULT_LOCALE ? "" : LOCALE_PATH[lang]) + "/work/" + id;
+}
+
+export const LINKEDIN_URL = "https://www.linkedin.com/in/marcin-sieradzki-5a9774150/";

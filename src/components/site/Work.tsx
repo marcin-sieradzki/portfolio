@@ -187,6 +187,7 @@ export class Work extends Component<{ children?: ReactNode }, State> {
   private caseStopsCache: Record<number, Stop[]> = {};
   private casePrefetchIO: IntersectionObserver | null = null;
   private caseOnClose = () => this.caseHide();
+  private caseOnHash = () => this.caseFromHash();
   private caseOnPrev = () => this.caseStep(-1);
   private caseOnNext = () => this.caseStep(1);
   private caseOnKey = (e: KeyboardEvent<HTMLDivElement>) => this.caseKey(e);
@@ -198,6 +199,8 @@ export class Work extends Component<{ children?: ReactNode }, State> {
     this.caseStill = reducedMotion();
     this.worksMount();
     this.casePrefetchMount();
+    this.caseFromHash();
+    window.addEventListener("hashchange", this.caseOnHash);
   }
 
   componentDidUpdate() {
@@ -205,6 +208,7 @@ export class Work extends Component<{ children?: ReactNode }, State> {
   }
 
   componentWillUnmount() {
+    window.removeEventListener("hashchange", this.caseOnHash);
     this.worksUnmount();
     this.caseUnmount();
     if (this.casePrefetchIO) this.casePrefetchIO.disconnect();
@@ -520,9 +524,35 @@ export class Work extends Component<{ children?: ReactNode }, State> {
     });
   }
 
+  /* ---------- deep links: /#market-view opens that project ---------- */
+
+  /* Open the project the address names, if it names one. Section anchors (#work, #contact) are left to the browser. */
+  caseFromHash() {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    const i = CASES.findIndex((c) => c.id === id);
+    if (i < 0) {
+      if (this.state.caseAt >= 0 && !id) this.caseHide();
+      return;
+    }
+    if (i === this.state.caseAt) return;
+    /* Behind the modal, the page waits at the project's card, so closing it lands where the project is. */
+    if (this.state.caseAt < 0) this.worksRefs[i].current?.scrollIntoView({ block: "center" });
+    this.caseShow(i);
+  }
+
+  /* The address follows the open project, so it can be copied and sent. replaceState fires no hashchange and adds
+     no history entry: Back still leaves the page rather than stepping through every project looked at. */
+  caseSetHash(id: string | null) {
+    const { pathname, search, hash } = window.location;
+    const next = id ? "#" + id : "";
+    if (hash === next) return;
+    window.history.replaceState(window.history.state, "", pathname + search + next);
+  }
+
   /* Open project i, or move to it when the modal is already open. Its neighbours are fetched too, for the arrows. */
   caseShow(i: number) {
     const n = CASES.length;
+    this.caseSetHash(CASES[i].id);
     void loadCase(CASES[i].id).catch(() => {});
     prefetchCase(CASES[(i + 1) % n].id);
     prefetchCase(CASES[(i + n - 1) % n].id);
@@ -557,6 +587,7 @@ export class Work extends Component<{ children?: ReactNode }, State> {
   }
 
   caseGone() {
+    this.caseSetHash(null);
     this.setState({ caseAt: -1, caseReady: false, caseLeaving: false });
   }
 

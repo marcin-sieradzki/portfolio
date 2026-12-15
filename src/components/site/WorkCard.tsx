@@ -255,22 +255,48 @@ export function WorkCard({
           ))}
         </div>
         {links.length ? (
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0 20px", ...at(u.x, u.tr) }}>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0 20px", ...at(u.x, u.tr) }}>
             {links.map((l) => (
+              /* Links leave the site in a new tab, so a reader comparing many projects keeps this page. A link to the
+                 live product itself is drawn as a button. */
               <a
                 key={l.href}
                 href={l.href}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "6px",
-                  padding: "8px 0 0",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  textDecoration: "none",
-                }}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={l.primary ? "wk-live" : undefined}
+                style={
+                  l.primary
+                    ? {
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "8px",
+                        minHeight: "44px",
+                        boxSizing: "border-box",
+                        margin: "8px 0 0",
+                        padding: "0 16px",
+                        borderRadius: "var(--perron-radius-md)",
+                        background: "var(--perron-color-surface-inverse)",
+                        color: "var(--perron-color-text-inverse)",
+                        fontSize: "15px",
+                        fontWeight: "600",
+                        textDecoration: "none",
+                      }
+                    : {
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "6px",
+                        minHeight: "44px",
+                        boxSizing: "border-box",
+                        padding: "8px 0 0",
+                        fontSize: "15px",
+                        fontWeight: "600",
+                        textDecoration: "none",
+                      }
+                }
               >
                 {t(l.label)} <LinkArrow />
+                <span className="sr-only">{t("(opens in a new tab)")}</span>
               </a>
             ))}
           </div>

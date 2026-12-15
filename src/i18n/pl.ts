@@ -243,8 +243,6 @@ export const pl: Record<string, string> = {
   Minutes: "Minuty",
   Mon: "Pn",
   "My own idea": "Mój pomysł",
-  "My own projects, Perron and Mylder, are public and built solo with coding agents, so you can see how I work.":
-    "Moje własne projekty, Perron i Mylder, są publiczne i zbudowane w pojedynkę z agentami kodującymi, więc możesz zobaczyć, jak pracuję.",
   "My part": "Moja rola",
   Next: "Następny",
   "Next project: {name}": "Następny projekt: {name}",
@@ -546,4 +544,65 @@ export const pl: Record<string, string> = {
   "A live crypto market view, built to show rendering performance in a trading UI: a candlestick chart drawn by hand on canvas, an order book batched per animation frame, and Replay at 1x, 5x and 20x. The market runs in a Web Worker; the main thread only paints.":
     "Widok rynku kryptowalut na żywo, zbudowany, by pokazać wydajność renderowania w interfejsie tradingowym: wykres świecowy rysowany ręcznie na canvasie, arkusz zleceń aktualizowany raz na klatkę animacji i powtórka w tempie 1x, 5x i 20x. Rynek działa w Web Workerze, a wątek główny tylko rysuje.",
   "no chart library": "bez biblioteki wykresów",
+  "My own projects, Perron, Mylder and the live market view, are public and built solo with coding agents, so you can see how I work.":
+    "Moje własne projekty, Perron, Mylder i widok rynku na żywo, są publiczne i zbudowane w pojedynkę z agentami kodującymi, więc możesz zobaczyć, jak pracuję.",
+  "What I'm looking for": "Czego szukam",
+  "A senior or lead frontend role, where the interface has to be fast, accessible and built on a design system. I like owning a product area end to end, working closely with designers, and bringing coding agents into how a team ships.":
+    "Roli senior lub lead frontend, w której interfejs ma być szybki, dostępny i zbudowany na design systemie. Lubię odpowiadać za obszar produktu od początku do końca, pracować blisko z projektantami i wprowadzać agentów kodujących do tego, jak zespół dostarcza oprogramowanie.",
+  "Open to": "Szukam",
+  "Senior and lead frontend roles, in Copenhagen or remote": "Ról senior i lead frontend, w Kopenhadze albo zdalnie",
+  Elsewhere: "Gdzie indziej",
+  "Open to senior and lead frontend roles, in Copenhagen or remote.":
+    "Szukam ról senior i lead frontend, w Kopenhadze albo zdalnie.",
+  "LinkedIn profile (opens in a new tab)": "Profil na LinkedIn (otwiera się w nowej karcie)",
+  "← All projects": "← Wszystkie projekty",
+  "More projects": "Więcej projektów",
+  "← {name}": "← {name}",
+  "{name} →": "{name} →",
+  "(opens in a new tab)": "(otwiera się w nowej karcie)",
+  Summary: "Podsumowanie",
+  Result: "Efekt",
+  "Built with": "Zbudowane z",
+  "Lead Software Engineer at Grundfos, and my own idea.": "Lead Software Engineer w Grundfos, i mój własny pomysł.",
+  "About 500 prototypes so far, used by 20 to 25 designers: minutes instead of hours.":
+    "Około 500 prototypów, używany przez 20 do 25 projektantów: minuty zamiast godzin.",
+  "Multi-agent loop, React prototypes, a sandbox with no network, an eval harness.":
+    "Pętla wielu agentów, prototypy w React, sandbox bez sieci, zestaw ewaluacji.",
+  "Senior Software Engineer at Maersk.": "Senior Software Engineer w Maersk.",
+  "One of the most visited pages on Maersk.com, seen millions of times a day, with its first A/B experiments.":
+    "Jedna z najczęściej odwiedzanych stron Maersk.com, oglądana miliony razy dziennie, z jej pierwszymi eksperymentami A/B.",
+  "Vue 3, two brand builds, embeddable views.": "Vue 3, dwie wersje marek, widoki do osadzenia.",
+  "Senior Software Engineer at Maersk: requirements with the business, then the APIs and the UI.":
+    "Senior Software Engineer w Maersk: wymagania z biznesem, potem API i interfejs.",
+  "Maker-checker approvals, with a delta engine that shows approvers exactly what changed.":
+    "Zatwierdzanie na cztery oczy, z silnikiem różnic, który pokazuje zatwierdzającym dokładnie, co się zmieniło.",
+  ".NET and RESTful APIs, a ruleset engine.": ".NET i REST API, silnik reguł.",
+  "Senior Software Engineer at Maersk, on the system from its early days. I led the v1 to v2 upgrade.":
+    "Senior Software Engineer w Maersk, przy systemie od jego początków. Prowadziłem migrację z v1 do v2.",
+  "70 components in 467+ UI repositories, 90% adoption, 2,600+ commits of mine.":
+    "70 komponentów w 467+ repozytoriach UI, 90% adopcji, ponad 2600 moich commitów.",
+  "Web components, one token source, 5 brands, 3 densities.":
+    "Web components, jedno źródło tokenów, 5 marek, 3 gęstości.",
+  "Lead developer in a team of 5 at Grundfos.": "Lead developer w pięcioosobowym zespole w Grundfos.",
+  "Built from zero: 65 components, adoption around 70%, audited weekly across 30 UI repositories.":
+    "Zbudowany od zera: 65 komponentów, adopcja około 70%, co tydzień audyt 30 repozytoriów UI.",
+  "React Aria, registries, a validator, an MCP server, agent skills, codemods.":
+    "React Aria, rejestry, walidator, serwer MCP, skille dla agentów, codemody.",
+  "Solo, with coding agents, in my own time.": "Solo, z agentami kodującymi, po godzinach.",
+  "Live at market.marcinsieradzki.com, with no chart library and its rendering performance measured.":
+    "Działa na market.marcinsieradzki.com, bez biblioteki wykresów, z zmierzoną wydajnością renderowania.",
+  "React, TypeScript, canvas, a Web Worker.": "React, TypeScript, canvas, Web Worker.",
+  "Full-stack Developer at VML MAP. I mentored two interns.":
+    "Full-stack Developer w VML MAP. Byłem mentorem dwojga stażystów.",
+  "Micro-frontends that each team deploys on its own, and 35% smaller bundles.":
+    "Mikrofrontendy, które każdy zespół wdraża sam, i bundle mniejsze o 35%.",
+  "Vue 2, .NET APIs, Azure Functions, WebSockets.": "Vue 2, API w .NET, Azure Functions, WebSockety.",
+  "Perron: open source, 54 components and 284 tokens. Mylder: Copenhagen's buses, S-tog, metro and trains on one live map.":
+    "Perron: open source, 54 komponenty i 284 tokeny. Mylder: autobusy, S-tog, metro i pociągi Kopenhagi na jednej mapie na żywo.",
+  "Design tokens, an MCP server, a live map.": "Tokeny projektowe, serwer MCP, mapa na żywo.",
+  "Lead Software Engineer at Grundfos.": "Lead Software Engineer w Grundfos.",
+  "The Component Factory has merged 22 components, each in about 60 minutes.":
+    "Component Factory scaliła 22 komponenty, każdy w około 60 minut.",
+  "Agent pipelines on five layers of trust, three brakes, human review.":
+    "Potoki agentów na pięciu warstwach zaufania, trzy hamulce, review człowieka.",
 };

@@ -1,6 +1,7 @@
 /* Markup generated from the Version E prototype (Site-E-Face.dc.html) by scripts/dc-to-jsx. Edit it here freely: the generator was a one-off. */
 
 import { useT } from "@/i18n/LocaleProvider";
+import { CaseSummary } from "./CaseSummary";
 export function CaseSchedules() {
   const t = useT();
   const nowW = Math.max(30, t("now").length * 5.4 + 10);
@@ -617,6 +618,7 @@ export function CaseSchedules() {
             {t("Routes, vessel schedules and port calls, seen millions of times a day.")}
           </p>
         </header>
+        <CaseSummary id="schedules" />
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", gap: "32px 56px" }}>
           <div style={{ flex: "3 1 420px", minWidth: "0", display: "flex", flexDirection: "column", gap: "28px" }}>
             <section style={{ display: "flex", flexDirection: "column", gap: "12px" }}>

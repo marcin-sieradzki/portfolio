@@ -59,6 +59,10 @@ export interface WorkProject {
   body: string;
   chips: string[];
   links?: { href: string; label: string }[];
+  /* The three lines a reader takes in first, at the top of the project: my part, what came of it, and what it is built with. */
+  summary: { role: string; result: string; stack: string };
+  /* A screenshot of the real product, for a project that is live: /work/<id>-800.webp and -1600.webp in public/. */
+  shot?: { alt: string; w: number; h: number };
   lead: AgentKey;
   sweep: { dir: "down" | "across"; agent: AgentKey };
   cursors: { agent: AgentKey; side: "left" | "right" }[];
@@ -72,6 +76,11 @@ export const PROJECTS: WorkProject[] = [
     kicker: "Grundfos · 2025 to now",
     body: "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks the result. Designers refine it in a Figma-like workspace and share prototypes with clients. It also connects to the company's RAG and its customer feedback platform.",
     chips: ["around 500 prototypes", "20 to 25 designers", "my own idea"],
+    summary: {
+      role: "Lead Software Engineer at Grundfos, and my own idea.",
+      result: "About 500 prototypes so far, used by 20 to 25 designers: minutes instead of hours.",
+      stack: "Multi-agent loop, React prototypes, a sandbox with no network, an eval harness.",
+    },
     lead: "code",
     sweep: { dir: "down", agent: "visual" },
     cursors: [
@@ -123,6 +132,12 @@ export const PROJECTS: WorkProject[] = [
     body: "One of the most visited pages on Maersk.com: routes, vessel schedules and port calls. Two brand builds, with an embeddable version of every view, and the page's first A/B experiments.",
     chips: ["millions of views every day", "Vue 3"],
     links: [{ href: "https://www.maersk.com/schedules", label: "maersk.com/schedules" }],
+    summary: {
+      role: "Senior Software Engineer at Maersk.",
+      result:
+        "One of the most visited pages on Maersk.com, seen millions of times a day, with its first A/B experiments.",
+      stack: "Vue 3, two brand builds, embeddable views.",
+    },
     lead: "research",
     sweep: { dir: "across", agent: "visual" },
     cursors: [
@@ -165,6 +180,11 @@ export const PROJECTS: WorkProject[] = [
     kicker: "Maersk · 2021 to 2024",
     body: "I took what the business needed from the app, turned it into requirements, and built it: the RESTful APIs and the UI on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.",
     chips: ["maker-checker approvals", ".NET APIs"],
+    summary: {
+      role: "Senior Software Engineer at Maersk: requirements with the business, then the APIs and the UI.",
+      result: "Maker-checker approvals, with a delta engine that shows approvers exactly what changed.",
+      stack: ".NET and RESTful APIs, a ruleset engine.",
+    },
     lead: "a11y",
     sweep: { dir: "down", agent: "visual" },
     cursors: [
@@ -216,6 +236,11 @@ export const PROJECTS: WorkProject[] = [
     body: "Framework-agnostic web components from one token source for 5 brands, light and dark, 3 densities. I was a developer on it from its early days, with 2,600+ commits, and I led the v1 to v2 upgrade.",
     chips: ["70 components", "467+ repositories", "90% adoption"],
     links: [{ href: "https://designsystem.maersk.com", label: "designsystem.maersk.com" }],
+    summary: {
+      role: "Senior Software Engineer at Maersk, on the system from its early days. I led the v1 to v2 upgrade.",
+      result: "70 components in 467+ UI repositories, 90% adoption, 2,600+ commits of mine.",
+      stack: "Web components, one token source, 5 brands, 3 densities.",
+    },
     lead: "test",
     sweep: { dir: "down", agent: "visual" },
     cursors: [
@@ -258,6 +283,11 @@ export const PROJECTS: WorkProject[] = [
     kicker: "Grundfos · Dec 2024 to now",
     body: "Built from zero on React Aria, and made for agents as much as for people. Registries say what exists, a validator blocks unknown components and invented tokens, and an MCP server and skills bring the system into coding agents.",
     chips: ["65 components", "adoption around 70%"],
+    summary: {
+      role: "Lead developer in a team of 5 at Grundfos.",
+      result: "Built from zero: 65 components, adoption around 70%, audited weekly across 30 UI repositories.",
+      stack: "React Aria, registries, a validator, an MCP server, agent skills, codemods.",
+    },
     lead: "docs",
     sweep: { dir: "across", agent: "a11y" },
     cursors: [
@@ -304,6 +334,16 @@ export const PROJECTS: WorkProject[] = [
       { href: "https://market.marcinsieradzki.com", label: "Open the market view" },
       { href: "https://github.com/marcin-sieradzki/live-market-view", label: "GitHub" },
     ],
+    summary: {
+      role: "Solo, with coding agents, in my own time.",
+      result: "Live at market.marcinsieradzki.com, with no chart library and its rendering performance measured.",
+      stack: "React, TypeScript, canvas, a Web Worker.",
+    },
+    shot: {
+      alt: "The live market view: candlestick chart, order book, paper trading ticket and the stress test bar.",
+      w: 1600,
+      h: 1000,
+    },
     lead: "perf",
     sweep: { dir: "down", agent: "test" },
     cursors: [
@@ -346,6 +386,11 @@ export const PROJECTS: WorkProject[] = [
     kicker: "VML MAP · 2020 to 2021",
     body: "A set of apps for email marketing automation and observability, such as a dashboard with live campaign statistics. Built as Vue 2 micro-frontends on .NET APIs and Azure Functions.",
     chips: ["Vue 2", "micro-frontends", ".NET APIs", "Azure Functions"],
+    summary: {
+      role: "Full-stack Developer at VML MAP. I mentored two interns.",
+      result: "Micro-frontends that each team deploys on its own, and 35% smaller bundles.",
+      stack: "Vue 2, .NET APIs, Azure Functions, WebSockets.",
+    },
     lead: "visual",
     sweep: { dir: "across", agent: "a11y" },
     cursors: [
@@ -401,6 +446,12 @@ export const PROJECTS: WorkProject[] = [
       { href: "https://perron.marcinsieradzki.com/", label: "Perron docs" },
       { href: "https://github.com/marcin-sieradzki/perron", label: "GitHub" },
     ],
+    summary: {
+      role: "Solo, with coding agents, in my own time.",
+      result:
+        "Perron: open source, 54 components and 284 tokens. Mylder: Copenhagen's buses, S-tog, metro and trains on one live map.",
+      stack: "Design tokens, an MCP server, a live map.",
+    },
     lead: "capture",
     sweep: { dir: "across", agent: "a11y" },
     cursors: [
@@ -443,6 +494,11 @@ export const PROJECTS: WorkProject[] = [
     kicker: "Grundfos · 2025 to now",
     body: "Five layers of trust come first: the codebase, static analysis, verification, prose and human review. On top, a system of agents turns a spec into pull requests through three brakes. Every run ends with a triage of what went wrong, so the factory gets better over time.",
     chips: ["built for GDS Studio", "Component Factory: 22 merged"],
+    summary: {
+      role: "Lead Software Engineer at Grundfos.",
+      result: "The Component Factory has merged 22 components, each in about 60 minutes.",
+      stack: "Agent pipelines on five layers of trust, three brakes, human review.",
+    },
     lead: "architect",
     sweep: { dir: "down", agent: "visual" },
     cursors: [

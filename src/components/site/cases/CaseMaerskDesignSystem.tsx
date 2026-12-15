@@ -1,6 +1,7 @@
 /* Markup generated from the Version E prototype (Site-E-Face.dc.html) by scripts/dc-to-jsx. Edit it here freely: the generator was a one-off. */
 
 import { useT } from "@/i18n/LocaleProvider";
+import { CaseSummary } from "./CaseSummary";
 export function CaseMaerskDesignSystem() {
   const t = useT();
   return (
@@ -1753,6 +1754,7 @@ export function CaseMaerskDesignSystem() {
             {t("One token source, five brands, any framework.")}
           </p>
         </header>
+        <CaseSummary id="maersk-ds" />
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", gap: "32px 56px" }}>
           <div style={{ flex: "3 1 420px", minWidth: "0", display: "flex", flexDirection: "column", gap: "28px" }}>
             <section style={{ display: "flex", flexDirection: "column", gap: "12px" }}>

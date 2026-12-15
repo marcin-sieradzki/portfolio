@@ -5,6 +5,7 @@ import portrait from "@/assets/marcin-480.webp";
 import type { ContactVals } from "./Contact";
 import { MotionToggle } from "./MotionToggle";
 import { useT } from "@/i18n/LocaleProvider";
+import { LINKEDIN_URL } from "@/i18n/config";
 
 export function ContactView({ v }: { v: ContactVals }) {
   const t = useT();
@@ -83,6 +84,35 @@ export function ContactView({ v }: { v: ContactVals }) {
                 "If you need AI agents in your software lifecycle, agents that run in production, a design system, or simply high-quality software, let's talk!",
               )}
             </p>
+            {/* Availability, so a recruiter knows at a glance that a message is welcome. */}
+            <p
+              style={{
+                margin: "0",
+                alignSelf: "flex-start",
+                display: "flex",
+                alignItems: "center",
+                gap: "10px",
+                padding: "8px 14px",
+                borderRadius: "var(--perron-radius-full)",
+                background: "var(--perron-color-surface-success)",
+                color: "var(--perron-color-text-success)",
+                fontSize: "15px",
+                lineHeight: "1.35",
+                fontWeight: "600",
+              }}
+            >
+              <span
+                aria-hidden="true"
+                style={{
+                  flex: "none",
+                  width: "8px",
+                  height: "8px",
+                  borderRadius: "50%",
+                  background: "var(--perron-color-status-success)",
+                }}
+              />
+              {t("Open to senior and lead frontend roles, in Copenhagen or remote.")}
+            </p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "8px" }}>
             <a
@@ -122,7 +152,7 @@ export function ContactView({ v }: { v: ContactVals }) {
             </a>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0 24px", fontSize: "15.5px", fontWeight: "600" }}>
               <a
-                href="https://www.linkedin.com/in/marcin-sieradzki-5a9774150/"
+                href={LINKEDIN_URL}
                 style={{ display: "flex", alignItems: "center", gap: "6px", padding: "11px 0", textDecoration: "none" }}
               >
                 LinkedIn{" "}

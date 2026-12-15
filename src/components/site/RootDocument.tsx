@@ -14,19 +14,18 @@ import "@/app/globals.css";
 const familjen = Familjen_Grotesk({
   variable: "--font-familjen",
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "600", "700"],
+  preload: false,
 });
 
 const schibsted = Schibsted_Grotesk({
   variable: "--font-schibsted",
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "600", "700"],
 });
 
 const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains",
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "600"],
+  preload: false,
 });
 
 /* Title, description, canonical URL and the hreflang links to every language of the page. */

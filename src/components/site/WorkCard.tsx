@@ -7,6 +7,7 @@ import type { CSSProperties, MouseEvent, RefObject } from "react";
 import { useT } from "@/i18n/LocaleProvider";
 import { AGENTS, type AgentKey, type WorkProject } from "@/lib/works";
 import type { Move, WorkUnit } from "./Work";
+import { Shot } from "./cases/CaseSummary";
 
 const POINTER = "M2.2 1.6v15.2l4-3.6 2.7 5.6 2.6-1.2-2.6-5.5 5.3-.3z";
 const CHIP: CSSProperties = {
@@ -228,6 +229,12 @@ export function WorkCard({
         >
           {t(p.body)}
         </p>
+        {/* a live project shows the real product too */}
+        {p.shot ? (
+          <div style={{ ...at(u.p, u.tr) }}>
+            <Shot id={p.id} shot={p.shot} sizes="(max-width: 700px) 100vw, 560px" crop="2 / 1" />
+          </div>
+        ) : null}
         <div
           style={{
             marginTop: "auto",
@@ -255,22 +262,48 @@ export function WorkCard({
           ))}
         </div>
         {links.length ? (
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0 20px", ...at(u.x, u.tr) }}>
-            {links.map((l) => (
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0 20px", ...at(u.x, u.tr) }}>
+            {links.map((l, i) => (
+              /* Links leave the site in a new tab, so a reader comparing many projects keeps this page. The first link
+                 of a live project is the product itself, drawn as a button. */
               <a
                 key={l.href}
                 href={l.href}
-                style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "6px",
-                  padding: "8px 0 0",
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  textDecoration: "none",
-                }}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={i === 0 && p.shot ? "wk-live" : undefined}
+                style={
+                  i === 0 && p.shot
+                    ? {
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "8px",
+                        minHeight: "44px",
+                        boxSizing: "border-box",
+                        margin: "8px 0 0",
+                        padding: "0 16px",
+                        borderRadius: "var(--perron-radius-md)",
+                        background: "var(--perron-color-surface-inverse)",
+                        color: "var(--perron-color-text-inverse)",
+                        fontSize: "15px",
+                        fontWeight: "600",
+                        textDecoration: "none",
+                      }
+                    : {
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "6px",
+                        minHeight: "44px",
+                        boxSizing: "border-box",
+                        padding: "8px 0 0",
+                        fontSize: "15px",
+                        fontWeight: "600",
+                        textDecoration: "none",
+                      }
+                }
               >
                 {t(l.label)} <LinkArrow />
+                <span className="sr-only">{t("(opens in a new tab)")}</span>
               </a>
             ))}
           </div>

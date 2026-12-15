@@ -1,5 +1,5 @@
 import portrait from "@/assets/marcin.webp";
-import { LOCALE_PATH, SITE_TITLE, SITE_URL, type Locale } from "@/i18n/config";
+import { LINKEDIN_URL, LOCALE_PATH, SITE_TITLE, SITE_URL, type Locale } from "@/i18n/config";
 import { translator } from "@/i18n/translate";
 
 /* Structured data (schema.org) for search engines: the site, this page as a profile page, and the person it is about.
@@ -74,7 +74,7 @@ export function PersonJsonLd({ lang }: { lang: Locale }) {
           "Local LLMs",
           "Accessibility",
         ],
-        sameAs: ["https://www.linkedin.com/in/marcin-sieradzki-5a9774150/", "https://github.com/marcin-sieradzki"],
+        sameAs: [LINKEDIN_URL, "https://github.com/marcin-sieradzki"],
       },
     ],
   };

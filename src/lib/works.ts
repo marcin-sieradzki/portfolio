@@ -58,11 +58,9 @@ export interface WorkProject {
   kicker: string;
   body: string;
   chips: string[];
-  links?: { href: string; label: string }[];
+  links?: { href: string; label: string; primary?: boolean }[];
   /* The three lines a reader takes in first, at the top of the project: my part, what came of it, and what it is built with. */
   summary: { role: string; result: string; stack: string };
-  /* A screenshot of the real product, for a project that is live: /work/<id>-800.webp and -1600.webp in public/. */
-  shot?: { alt: string; w: number; h: number };
   lead: AgentKey;
   sweep: { dir: "down" | "across"; agent: AgentKey };
   cursors: { agent: AgentKey; side: "left" | "right" }[];
@@ -331,18 +329,13 @@ export const PROJECTS: WorkProject[] = [
     body: "A live crypto market view, built to show rendering performance in a trading UI: a candlestick chart drawn by hand on canvas, an order book batched per animation frame, and Replay at 1x, 5x and 20x. The market runs in a Web Worker; the main thread only paints.",
     chips: ["no chart library", "Web Worker", "WCAG 2.2 AA"],
     links: [
-      { href: "https://market.marcinsieradzki.com", label: "Open the market view" },
+      { href: "https://market.marcinsieradzki.com", label: "Open the market view", primary: true },
       { href: "https://github.com/marcin-sieradzki/live-market-view", label: "GitHub" },
     ],
     summary: {
       role: "Solo, with coding agents, in my own time.",
       result: "Live at market.marcinsieradzki.com, with no chart library and its rendering performance measured.",
       stack: "React, TypeScript, canvas, a Web Worker.",
-    },
-    shot: {
-      alt: "The live market view: candlestick chart, order book, paper trading ticket and the stress test bar.",
-      w: 1600,
-      h: 1000,
     },
     lead: "perf",
     sweep: { dir: "down", agent: "test" },
@@ -442,7 +435,7 @@ export const PROJECTS: WorkProject[] = [
     body: "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.",
     chips: ["54 components", "284 tokens", "open source"],
     links: [
-      { href: "https://mylder.marcinsieradzki.com/en", label: "Open Mylder" },
+      { href: "https://mylder.marcinsieradzki.com/en", label: "Open Mylder", primary: true },
       { href: "https://perron.marcinsieradzki.com/", label: "Perron docs" },
       { href: "https://github.com/marcin-sieradzki/perron", label: "GitHub" },
     ],

@@ -7,7 +7,6 @@ import type { CSSProperties, MouseEvent, RefObject } from "react";
 import { useT } from "@/i18n/LocaleProvider";
 import { AGENTS, type AgentKey, type WorkProject } from "@/lib/works";
 import type { Move, WorkUnit } from "./Work";
-import { Shot } from "./cases/CaseSummary";
 
 const POINTER = "M2.2 1.6v15.2l4-3.6 2.7 5.6 2.6-1.2-2.6-5.5 5.3-.3z";
 const CHIP: CSSProperties = {
@@ -229,12 +228,6 @@ export function WorkCard({
         >
           {t(p.body)}
         </p>
-        {/* a live project shows the real product too */}
-        {p.shot ? (
-          <div style={{ ...at(u.p, u.tr) }}>
-            <Shot id={p.id} shot={p.shot} sizes="(max-width: 700px) 100vw, 560px" crop="2 / 1" />
-          </div>
-        ) : null}
         <div
           style={{
             marginTop: "auto",
@@ -263,17 +256,17 @@ export function WorkCard({
         </div>
         {links.length ? (
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0 20px", ...at(u.x, u.tr) }}>
-            {links.map((l, i) => (
-              /* Links leave the site in a new tab, so a reader comparing many projects keeps this page. The first link
-                 of a live project is the product itself, drawn as a button. */
+            {links.map((l) => (
+              /* Links leave the site in a new tab, so a reader comparing many projects keeps this page. A link to the
+                 live product itself is drawn as a button. */
               <a
                 key={l.href}
                 href={l.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={i === 0 && p.shot ? "wk-live" : undefined}
+                className={l.primary ? "wk-live" : undefined}
                 style={
-                  i === 0 && p.shot
+                  l.primary
                     ? {
                         display: "flex",
                         alignItems: "center",

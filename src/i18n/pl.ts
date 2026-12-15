@@ -592,8 +592,6 @@ export const pl: Record<string, string> = {
   "Live at market.marcinsieradzki.com, with no chart library and its rendering performance measured.":
     "Działa na market.marcinsieradzki.com, bez biblioteki wykresów, z zmierzoną wydajnością renderowania.",
   "React, TypeScript, canvas, a Web Worker.": "React, TypeScript, canvas, Web Worker.",
-  "The live market view: candlestick chart, order book, paper trading ticket and the stress test bar.":
-    "Widok rynku na żywo: wykres świecowy, arkusz zleceń, formularz handlu na niby i pasek testu obciążenia.",
   "Full-stack Developer at VML MAP. I mentored two interns.":
     "Full-stack Developer w VML MAP. Byłem mentorem dwojga stażystów.",
   "Micro-frontends that each team deploys on its own, and 35% smaller bundles.":

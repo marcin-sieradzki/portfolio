@@ -25,9 +25,7 @@ export function projectMetadata(lang: Locale, id: string): Metadata {
   const p = project(id);
   const title = `${t(p.name)} · Marcin Sieradzki`;
   const description = t(p.body);
-  const image = p.shot
-    ? { url: `/work/${p.id}-1600.webp`, width: p.shot.w, height: p.shot.h, alt: t(p.shot.alt) }
-    : { url: OG_IMAGE[lang], width: 1200, height: 630, alt: title };
+  const image = { url: OG_IMAGE[lang], width: 1200, height: 630, alt: title };
   return {
     title,
     description,

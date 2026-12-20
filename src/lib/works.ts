@@ -128,12 +128,12 @@ export const PROJECTS: WorkProject[] = [
     name: "Schedules on Maersk.com",
     kicker: "Maersk · 2021 to 2024",
     body: "One of the most visited pages on Maersk.com: routes, vessel schedules and port calls. Two brand builds, with an embeddable version of every view, and the page's first A/B experiments.",
-    chips: ["millions of views every day", "Vue 3"],
+    chips: ["around a million visits a day", "Vue 3"],
     links: [{ href: "https://www.maersk.com/schedules", label: "maersk.com/schedules" }],
     summary: {
       role: "Senior Software Engineer at Maersk.",
       result:
-        "One of the most visited pages on Maersk.com, seen millions of times a day, with its first A/B experiments.",
+        "One of the most visited pages on Maersk.com, with around a million visits a day. I ran its first A/B experiments.",
       stack: "Vue 3, two brand builds, embeddable views.",
     },
     lead: "research",
@@ -280,10 +280,10 @@ export const PROJECTS: WorkProject[] = [
     name: "Grundfos design system",
     kicker: "Grundfos · Dec 2024 to now",
     body: "Built from zero on React Aria, and made for agents as much as for people. Registries say what exists, a validator blocks unknown components and invented tokens, and an MCP server and skills bring the system into coding agents.",
-    chips: ["65 components", "adoption around 70%"],
+    chips: ["65 components", "used in 80% of repositories"],
     summary: {
       role: "Lead developer in a team of 5 at Grundfos.",
-      result: "Built from zero: 65 components, adoption around 70%, audited weekly across 30 UI repositories.",
+      result: "Built from zero: 65 components, used in 80% of repositories, audited weekly across 30 UI repositories.",
       stack: "React Aria, registries, a validator, an MCP server, agent skills, codemods.",
     },
     lead: "docs",

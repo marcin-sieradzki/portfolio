@@ -1217,7 +1217,7 @@ export function CaseGrundfos() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  {t("Around 70%")}
+                  {t("80%")}
                 </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>

@@ -219,7 +219,7 @@ export function Experience({ lang }: { lang: Locale }) {
             }}
           >
             <li>{t("Maersk Design System: 70 web components in 467+ repositories.")}</li>
-            <li>{t("Schedules, with millions of views every day.")}</li>
+            <li>{t("Schedules, with around a million visits a day.")}</li>
             <li>{t("Vendor Master Data: APIs, ruleset UI and approval workflow.")}</li>
             <li>{t("Led technical interviews and mentored a junior developer to key contributor.")}</li>
             <li>{t("Early adopter of agentic development in a 10-person team.")}</li>

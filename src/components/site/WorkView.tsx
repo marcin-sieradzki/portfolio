@@ -63,7 +63,7 @@ export function WorkView({ v, children }: { v: WorkVals; children?: ReactNode })
             }}
           >
             {t(
-              "Agent pipelines inside the software lifecycle, the design systems they build from, and customer-facing products with millions of views a day. Built at Grundfos, Maersk and VML MAP, and in my own time.",
+              "Agent pipelines inside the software lifecycle, the design systems they build from, and customer-facing products with around a million visits a day. Built at Grundfos, Maersk and VML MAP, and in my own time.",
             )}
           </p>
         </div>

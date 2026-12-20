@@ -615,7 +615,7 @@ export function CaseSchedules() {
               textWrap: "balance",
             }}
           >
-            {t("Routes, vessel schedules and port calls, seen millions of times a day.")}
+            {t("Routes, vessel schedules and port calls, with around a million visits a day.")}
           </p>
         </header>
         <CaseSummary id="schedules" />
@@ -781,7 +781,7 @@ export function CaseSchedules() {
             >
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>
                 <dt style={{ fontSize: "13.5px", lineHeight: "1.4", color: "var(--perron-color-text-secondary)" }}>
-                  {t("of views every day")}
+                  {t("visits a day")}
                 </dt>
                 <dd
                   style={{
@@ -790,7 +790,7 @@ export function CaseSchedules() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  {t("Millions")}
+                  {t("Around 1M")}
                 </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>

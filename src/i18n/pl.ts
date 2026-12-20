@@ -83,8 +83,8 @@ export const pl: Record<string, string> = {
   Accessibility: "Dostępność",
   "Adoption audit": "Audyt wdrożenia",
   "Agent pipelines": "Potoki agentów",
-  "Agent pipelines inside the software lifecycle, the design systems they build from, and customer-facing products with millions of views a day. Built at Grundfos, Maersk and VML MAP, and in my own time.":
-    "Potoki agentów w cyklu wytwarzania oprogramowania, design systemy, z których budują, i produkty dla klientów z milionami wyświetleń dziennie. Zbudowane w Grundfosie, Maersku i VML MAP oraz po godzinach.",
+  "Agent pipelines inside the software lifecycle, the design systems they build from, and customer-facing products with around a million visits a day. Built at Grundfos, Maersk and VML MAP, and in my own time.":
+    "Potoki agentów w cyklu wytwarzania oprogramowania, design systemy, z których budują, i produkty dla klientów z około milionem wizyt dziennie. Zbudowane w Grundfosie, Maersku i VML MAP oraz po godzinach.",
   "Agent skills": "Skille dla agentów",
   "Agents build from it": "Agenci z niego budują",
   "Agents run the app themselves and show that a change works, with evidence a person can look at.":
@@ -102,7 +102,7 @@ export const pl: Record<string, string> = {
   "Apps for email marketing automation and observability: Vue 2, .NET APIs and Azure Functions.":
     "Aplikacje do automatyzacji i monitorowania e-mail marketingu: Vue 2, API w .NET i Azure Functions.",
   Architect: "Architekt",
-  "Around 70%": "Około 70%",
+  "80%": "80%",
   "Automated checks, a reviewer that reads the diff cold, and a verifier that never sees the code: it drives the running app and gives a verdict.":
     "Automatyczne kontrole, recenzent, który czyta diff na świeżo, i weryfikator, który nigdy nie widzi kodu: steruje działającą aplikacją i wydaje werdykt.",
   "Bachelor in Web Development": "Licencjat z Web Development",
@@ -239,7 +239,7 @@ export const pl: Record<string, string> = {
   "Micro-frontends": "Mikrofrontendy",
   "Micro-frontends with Module Federation: 35% smaller bundles, independent deployments per team.":
     "Mikrofrontendy z Module Federation: bundle mniejsze o 35% i niezależne wdrożenia dla każdego zespołu.",
-  Millions: "Miliony",
+  "Around 1M": "Około 1 mln",
   Minutes: "Minuty",
   Mon: "Pn",
   "My own idea": "Mój pomysł",
@@ -301,8 +301,8 @@ export const pl: Record<string, string> = {
   Routes: "Trasy",
   "Routes, vessel schedules and port calls, on one of the most visited pages on Maersk.com.":
     "Trasy, rozkłady statków i zawinięcia do portów na jednej z najczęściej odwiedzanych stron Maersk.com.",
-  "Routes, vessel schedules and port calls, seen millions of times a day.":
-    "Trasy, rozkłady statków i zawinięcia do portów, oglądane miliony razy dziennie.",
+  "Routes, vessel schedules and port calls, with around a million visits a day.":
+    "Trasy, rozkłady statków i zawinięcia do portów, z około milionem wizyt dziennie.",
   "Rules, skills and AGENTS.md, kept for the few things that need judgement.":
     "Reguły, skille i AGENTS.md, zostawione dla nielicznych spraw, które wymagają oceny.",
   "Ruleset engine": "Silnik reguł",
@@ -310,7 +310,7 @@ export const pl: Record<string, string> = {
   "Sandbox, no network": "Sandbox bez sieci",
   Sat: "So",
   "Schedules on Maersk.com": "Schedules na Maersk.com",
-  "Schedules, with millions of views every day.": "Schedules, z milionami wyświetleń dziennie.",
+  "Schedules, with around a million visits a day.": "Schedules, z około milionem wizyt dziennie.",
   "See the work": "Zobacz projekty",
   "Shows approvers exactly what changed.": "Pokazuje akceptującym dokładnie, co się zmieniło.",
   Skills: "Skille",
@@ -404,7 +404,7 @@ export const pl: Record<string, string> = {
   "Your team?": "Twój zespół?",
   "20 to 25 designers": "20 do 25 projektantów",
   adoption: "wdrożenia",
-  "adoption around 70%": "wdrożenie około 70%",
+  "used in 80% of repositories": "używany w 80% repozytoriów",
   agents: "agentów",
   "agents run the app and show the evidence": "agenci uruchamiają aplikację i pokazują dowody",
   "and more...": "i więcej...",
@@ -448,10 +448,10 @@ export const pl: Record<string, string> = {
   "maker-checker approvals": "akceptacje maker-checker",
   "master data": "dane podstawowe",
   "micro-frontends": "mikrofrontendy",
-  "millions of views every day": "miliony wyświetleń dziennie",
+  "around a million visits a day": "około miliona wizyt dziennie",
   "my own idea": "mój pomysł",
   now: "teraz",
-  "of views every day": "wyświetleń dziennie",
+  "visits a day": "wizyt dziennie",
   "one deploy for everyone": "jedno wdrożenie dla wszystkich",
   patterns: "wzorców",
   "people in the team": "osób w zespole",
@@ -569,8 +569,8 @@ export const pl: Record<string, string> = {
   "Multi-agent loop, React prototypes, a sandbox with no network, an eval harness.":
     "Pętla wielu agentów, prototypy w React, sandbox bez sieci, zestaw ewaluacji.",
   "Senior Software Engineer at Maersk.": "Senior Software Engineer w Maersk.",
-  "One of the most visited pages on Maersk.com, seen millions of times a day, with its first A/B experiments.":
-    "Jedna z najczęściej odwiedzanych stron Maersk.com, oglądana miliony razy dziennie, z jej pierwszymi eksperymentami A/B.",
+  "One of the most visited pages on Maersk.com, with around a million visits a day. I ran its first A/B experiments.":
+    "Jedna z najczęściej odwiedzanych stron Maersk.com, z około milionem wizyt dziennie. Prowadziłem jej pierwsze eksperymenty A/B.",
   "Vue 3, two brand builds, embeddable views.": "Vue 3, dwie wersje marek, widoki do osadzenia.",
   "Senior Software Engineer at Maersk: requirements with the business, then the APIs and the UI.":
     "Senior Software Engineer w Maersk: wymagania z biznesem, potem API i interfejs.",
@@ -584,8 +584,8 @@ export const pl: Record<string, string> = {
   "Web components, one token source, 5 brands, 3 densities.":
     "Web components, jedno źródło tokenów, 5 marek, 3 gęstości.",
   "Lead developer in a team of 5 at Grundfos.": "Lead developer w pięcioosobowym zespole w Grundfos.",
-  "Built from zero: 65 components, adoption around 70%, audited weekly across 30 UI repositories.":
-    "Zbudowany od zera: 65 komponentów, adopcja około 70%, co tydzień audyt 30 repozytoriów UI.",
+  "Built from zero: 65 components, used in 80% of repositories, audited weekly across 30 UI repositories.":
+    "Zbudowany od zera: 65 komponentów, używany w 80% repozytoriów, co tydzień audyt 30 repozytoriów UI.",
   "React Aria, registries, a validator, an MCP server, agent skills, codemods.":
     "React Aria, rejestry, walidator, serwer MCP, skille dla agentów, codemody.",
   "Solo, with coding agents, in my own time.": "Solo, z agentami kodującymi, po godzinach.",

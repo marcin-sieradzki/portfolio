@@ -547,7 +547,7 @@ export function CaseSoftwareFactory() {
                     </strong>
                     <span style={{ fontSize: "15px", lineHeight: "1.55", color: "var(--perron-color-text-secondary)" }}>
                       {t(
-                        "The same idea for design system components. An agreed Figma component and its docs page go in, eight agents with one job each build it, a system check decides, and a draft pull request with code, tests, stories and docs comes out. 22 components merged, about 60 minutes each.",
+                        "The same idea for design system components. An agreed Figma component and its docs page go in, eight agents with one job each build it, a system check decides, and a draft pull request with code, tests, stories and docs comes out. 35 components merged, about 60 minutes each.",
                       )}
                     </span>
                   </div>
@@ -631,7 +631,7 @@ export function CaseSoftwareFactory() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  22
+                  35
                 </dd>
               </div>
             </dl>

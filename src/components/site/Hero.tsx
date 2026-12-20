@@ -290,7 +290,7 @@ export function Hero({ lang }: { lang: Locale }) {
                 fontVariantNumeric: "tabular-nums",
               }}
             >
-              22
+              35
             </dd>
           </div>
         </dl>

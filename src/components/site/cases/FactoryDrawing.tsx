@@ -195,7 +195,7 @@ export function FactoryDrawing() {
       preserveAspectRatio="xMidYMid slice"
       role="img"
       aria-label={t(
-        "Underneath, a stack of five layers of trust, built from the bottom up: the codebase, static analysis, verification, prose and human review. On top of it, the software factory as one long pipe. A spec becomes tickets, an implementer pump builds each ticket test-first, and three brakes sit on the pipe: checks, review and verdict. A return pipe under them is marked rework, two rounds at most. A hand valve marked human review leads to a pull request, and a pipe marked triage after every run leads from there back to the factory. A tag in the corner names the side line, the Component Factory, with 22 components merged.",
+        "Underneath, a stack of five layers of trust, built from the bottom up: the codebase, static analysis, verification, prose and human review. On top of it, the software factory as one long pipe. A spec becomes tickets, an implementer pump builds each ticket test-first, and three brakes sit on the pipe: checks, review and verdict. A return pipe under them is marked rework, two rounds at most. A hand valve marked human review leads to a pull request, and a pipe marked triage after every run leads from there back to the factory. A tag in the corner names the side line, the Component Factory, with 35 components merged.",
       )}
       style={{ display: "block", width: "100%", height: "100%" }}
     >
@@ -232,7 +232,7 @@ export function FactoryDrawing() {
         />
       ))}
       <Label x={148} y={75.5} anchor="start">
-        {t("22 components merged")}
+        {t("35 components merged")}
       </Label>
 
       {/* triage: from the pull request back to the factory */}

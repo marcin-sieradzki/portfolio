@@ -486,10 +486,10 @@ export const PROJECTS: WorkProject[] = [
     name: "Software factory",
     kicker: "Grundfos · 2025 to now",
     body: "Five layers of trust come first: the codebase, static analysis, verification, prose and human review. On top, a system of agents turns a spec into pull requests through three brakes. Every run ends with a triage of what went wrong, so the factory gets better over time.",
-    chips: ["built for GDS Studio", "Component Factory: 22 merged"],
+    chips: ["built for GDS Studio", "Component Factory: 35 merged"],
     summary: {
       role: "Lead Software Engineer at Grundfos.",
-      result: "The Component Factory has merged 22 components, each in about 60 minutes.",
+      result: "The Component Factory has merged 35 components, each in about 60 minutes.",
       stack: "Agent pipelines on five layers of trust, three brakes, human review.",
     },
     lead: "architect",

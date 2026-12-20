@@ -14,7 +14,7 @@ export const pl: Record<string, string> = {
   "2,600+": "2600+",
   "2. Static analysis": "2. Analiza statyczna",
   "2025 to now": "od 2025",
-  "22 components merged": "22 komponenty scalone",
+  "35 components merged": "35 komponentów scalonych",
   "284 tokens": "284 tokenów",
   "3 densities": "3 gęstości",
   "3. Verification": "3. Weryfikacja",
@@ -124,7 +124,7 @@ export const pl: Record<string, string> = {
   "Close project details": "Zamknij szczegóły projektu",
   "Code Writer": "Programista",
   Codemods: "Codemody",
-  "Component Factory: 22 merged": "Component Factory: 22 scalone",
+  "Component Factory: 35 merged": "Component Factory: 35 scalonych",
   "Component registry": "Rejestr komponentów",
   Components: "Komponenty",
   "Connected to what the company knows": "Połączone z wiedzą firmy",
@@ -347,8 +347,8 @@ export const pl: Record<string, string> = {
   "The page's first A/B experiments.": "Pierwsze testy A/B na tej stronie.",
   "The rules decide the form. The delta shows what changed.":
     "Reguły decydują o formularzu. Delta pokazuje, co się zmieniło.",
-  "The same idea for design system components. An agreed Figma component and its docs page go in, eight agents with one job each build it, a system check decides, and a draft pull request with code, tests, stories and docs comes out. 22 components merged, about 60 minutes each.":
-    "Ten sam pomysł dla komponentów design systemu. Na wejściu uzgodniony komponent z Figmy i jego strona dokumentacji, buduje go ośmiu agentów, każdy z jednym zadaniem, kontrola systemu decyduje, a na wyjściu jest szkic pull requesta z kodem, testami, stories i dokumentacją. 22 komponenty scalone, każdy w około 60 minut.",
+  "The same idea for design system components. An agreed Figma component and its docs page go in, eight agents with one job each build it, a system check decides, and a draft pull request with code, tests, stories and docs comes out. 35 components merged, about 60 minutes each.":
+    "Ten sam pomysł dla komponentów design systemu. Na wejściu uzgodniony komponent z Figmy i jego strona dokumentacji, buduje go ośmiu agentów, każdy z jednym zadaniem, kontrola systemu decyduje, a na wyjściu jest szkic pull requesta z kodem, testami, stories i dokumentacją. 35 komponentów scalonych, każdy w około 60 minut.",
   "Then, the factory": "Potem fabryka",
   "This page": "Ta strona",
   "This project did not load.": "Nie udało się wczytać projektu.",
@@ -368,8 +368,8 @@ export const pl: Record<string, string> = {
   "UI repositories audited weekly": "repozytoriów UI audytowanych co tydzień",
   "UI repositories on the Maersk Design System, which I helped build from its early days":
     "repozytoriów UI korzysta z Maersk Design System, który współtworzyłem od początku",
-  "Underneath, a stack of five layers of trust, built from the bottom up: the codebase, static analysis, verification, prose and human review. On top of it, the software factory as one long pipe. A spec becomes tickets, an implementer pump builds each ticket test-first, and three brakes sit on the pipe: checks, review and verdict. A return pipe under them is marked rework, two rounds at most. A hand valve marked human review leads to a pull request, and a pipe marked triage after every run leads from there back to the factory. A tag in the corner names the side line, the Component Factory, with 22 components merged.":
-    "Na dole stos pięciu warstw zaufania, budowanych od spodu: kod, analiza statyczna, weryfikacja, proza i review człowieka. Na nim fabryka oprogramowania jako jedna długa rura. Specyfikacja zamienia się w zadania, pompa implementera buduje każde zadanie zaczynając od testów, a na rurze siedzą trzy hamulce: kontrole, review i werdykt. Rura powrotna pod nimi jest oznaczona jako poprawki, maksymalnie dwie rundy. Zawór ręczny z napisem review człowieka prowadzi do pull requesta, a stamtąd rura z napisem triaż po każdym przebiegu wraca do fabryki. Etykieta w rogu nazywa linię boczną, Component Factory, z 22 scalonymi komponentami.",
+  "Underneath, a stack of five layers of trust, built from the bottom up: the codebase, static analysis, verification, prose and human review. On top of it, the software factory as one long pipe. A spec becomes tickets, an implementer pump builds each ticket test-first, and three brakes sit on the pipe: checks, review and verdict. A return pipe under them is marked rework, two rounds at most. A hand valve marked human review leads to a pull request, and a pipe marked triage after every run leads from there back to the factory. A tag in the corner names the side line, the Component Factory, with 35 components merged.":
+    "Na dole stos pięciu warstw zaufania, budowanych od spodu: kod, analiza statyczna, weryfikacja, proza i review człowieka. Na nim fabryka oprogramowania jako jedna długa rura. Specyfikacja zamienia się w zadania, pompa implementera buduje każde zadanie zaczynając od testów, a na rurze siedzą trzy hamulce: kontrole, review i werdykt. Rura powrotna pod nimi jest oznaczona jako poprawki, maksymalnie dwie rundy. Zawór ręczny z napisem review człowieka prowadzi do pull requesta, a stamtąd rura z napisem triaż po każdym przebiegu wraca do fabryki. Etykieta w rogu nazywa linię boczną, Component Factory, z 35 scalonymi komponentami.",
   "Underneath, the five layers of trust the factory stands on, built from the bottom up. On top, the factory: a spec, its tickets, the implementer, three brakes and the human review. The triage pipe carries what a run learned back into the layers.":
     "Na dole pięć warstw zaufania, na których stoi fabryka, budowanych od spodu. Na górze fabryka: specyfikacja, jej zadania, implementer, trzy hamulce i review człowieka. Rura triażu zanosi to, czego nauczył się przebieg, z powrotem do warstw.",
   "VML MAP · 2020 to 2021": "VML MAP · 2020–2021",
@@ -601,8 +601,8 @@ export const pl: Record<string, string> = {
     "Perron: open source, 54 komponenty i 284 tokeny. Mylder: autobusy, S-tog, metro i pociągi Kopenhagi na jednej mapie na żywo.",
   "Design tokens, an MCP server, a live map.": "Tokeny projektowe, serwer MCP, mapa na żywo.",
   "Lead Software Engineer at Grundfos.": "Lead Software Engineer w Grundfos.",
-  "The Component Factory has merged 22 components, each in about 60 minutes.":
-    "Component Factory scaliła 22 komponenty, każdy w około 60 minut.",
+  "The Component Factory has merged 35 components, each in about 60 minutes.":
+    "Component Factory scaliła 35 komponentów, każdy w około 60 minut.",
   "Agent pipelines on five layers of trust, three brakes, human review.":
     "Potoki agentów na pięciu warstwach zaufania, trzy hamulce, review człowieka.",
 };

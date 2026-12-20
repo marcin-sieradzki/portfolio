@@ -115,6 +115,9 @@ export class Portrait extends Component<object, { faceLive: boolean }> {
   private faceVisible = true;
   private faceMounted = false;
   private faceStill = false; /* prefers-reduced-motion */
+  /* On a phone the portrait is on the first screen, and the visitor's mesh drawing would run while the page loads.
+     There it waits for the first scroll or touch (faceArm). */
+  private faceWaitForUser = false;
 
   /* elements and observers */
   private faceBoxEl: HTMLDivElement | null = null;
@@ -156,6 +159,11 @@ export class Portrait extends Component<object, { faceLive: boolean }> {
   componentDidMount() {
     this.faceMounted = true;
     this.faceStill = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    this.faceWaitForUser = !!(window.matchMedia && window.matchMedia("(max-width: 860px)").matches);
+    if (this.faceWaitForUser) {
+      window.addEventListener("scroll", this.faceArm, { once: true, passive: true });
+      window.addEventListener("pointerdown", this.faceArm, { once: true, passive: true });
+    }
     this.faceAttach();
   }
 
@@ -163,7 +171,18 @@ export class Portrait extends Component<object, { faceLive: boolean }> {
     this.faceAttach();
   }
 
+  /* The first scroll or touch on a phone: the visitor may start now. */
+  faceArm = () => {
+    window.removeEventListener("scroll", this.faceArm);
+    window.removeEventListener("pointerdown", this.faceArm);
+    if (!this.faceWaitForUser) return;
+    this.faceWaitForUser = false;
+    if (this.faceVisible && !this.faceGhostOn && !this.faceTimer) this.faceSchedule(900);
+  };
+
   componentWillUnmount() {
+    window.removeEventListener("scroll", this.faceArm);
+    window.removeEventListener("pointerdown", this.faceArm);
     this.faceGhostStop(); /* clears the timer and hides the visitor */
     this.faceWatch(false);
     this.faceUser = false;
@@ -700,7 +719,7 @@ export class Portrait extends Component<object, { faceLive: boolean }> {
   /* ---------- the scripted visitor ---------- */
 
   faceAuto() {
-    return this.faceMounted && !this.faceStill;
+    return this.faceMounted && !this.faceStill && !this.faceWaitForUser;
   }
 
   /* One timer, no ticking: wake the visitor after ms. */

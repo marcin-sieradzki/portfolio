@@ -15,7 +15,6 @@ export const pl: Record<string, string> = {
   "2. Static analysis": "2. Analiza statyczna",
   "2025 to now": "od 2025",
   "35 components merged": "35 komponentów scalonych",
-  "284 tokens": "284 tokenów",
   "3 densities": "3 gęstości",
   "3. Verification": "3. Weryfikacja",
   "35% smaller bundles": "bundle mniejsze o 35%",
@@ -24,9 +23,7 @@ export const pl: Record<string, string> = {
   "5 brands": "5 marek",
   "5 colours, 5 brands": "5 kolorów, 5 marek",
   "5. Human review": "5. Review człowieka",
-  "54 components": "54 komponenty",
   "7 years at": "7 lat w firmach",
-  "65 components": "65 komponentów",
   "65 in the system": "65 w systemie",
   "70 components": "70 komponentów",
   "70 containers, 70 components": "70 kontenerów, 70 komponentów",
@@ -37,8 +34,6 @@ export const pl: Record<string, string> = {
     "Rejestr komponentów i rejestr tokenów, z których narzędzia i agenci mogą odczytać, co istnieje.",
   "A container ship at night. Its hull reads One token source and it carries 70 containers in five colours, one for each component and brand.":
     "Kontenerowiec nocą. Na kadłubie napis Jedno źródło tokenów, a na pokładzie 70 kontenerów w pięciu kolorach, po jednym na każdy komponent i markę.",
-  "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 284 tokens, 54 components, 14 patterns and 4 languages.":
-    "Przekrój przez Kopenhagę nocą: S-tog na wiadukcie, żółty autobus na ulicy i metro na peronie poniżej. Każdy pojazd ma znacznik pozycji, który mówi, jak świeża jest, a tablica odjazdów pokazuje 284 tokeny, 54 komponenty, 14 wzorców i 4 języki.",
   "A cut through Copenhagen. S-tog, bus and metro each carry a marker that says how fresh the position is. The departure board lists what Perron ships.":
     "Przekrój przez Kopenhagę. S-tog, autobus i metro mają znaczniki, które mówią, jak świeża jest ich pozycja. Tablica odjazdów pokazuje, co zawiera Perron.",
   "A designer describes the UI in plain words.": "Projektant opisuje UI zwykłymi słowami.",
@@ -46,8 +41,6 @@ export const pl: Record<string, string> = {
     "Aplikacja desktopowa, w której projektant opisuje ekran, a pętla wielu agentów buduje działający prototyp w React z prawdziwych komponentów i tokenów design systemu. Każdy wynik sprawdza agent recenzent, który nigdy nie widzi promptu. Projektanci dopracowują prototypy w przestrzeni roboczej podobnej do Figmy (nieskończone płótno, kliknięcie elementu, żeby agent zmienił tylko jego, warstwy, właściwości, wersje) i udostępniają je klientom.",
   "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks the result. Designers refine it in a Figma-like workspace and share prototypes with clients. It also connects to the company's RAG and its customer feedback platform.":
     "Aplikacja desktopowa, w której projektant opisuje ekran, a pętla wielu agentów buduje działający prototyp w React z prawdziwych komponentów i tokenów design systemu. Wynik sprawdza agent recenzent, który nigdy nie widzi promptu. Projektanci dopracowują prototyp w przestrzeni roboczej podobnej do Figmy i udostępniają prototypy klientom. Łączy się też z firmowym RAG-iem i platformą opinii klientów.",
-  "A developer on the system from its early days, with 2,600+ commits.":
-    "Rozwijałem system od początku, mam w nim ponad 2600 commitów.",
   "A pump drawn as the agent: a brief and the design system flow in from the left, a system check with four passed checks sits on the outlet, a return pipe is marked 2 fix rounds, and a working prototype fills in on the right.":
     "Pompa narysowana jako agent: z lewej wpływają brief i design system, na wylocie siedzi kontrola systemu z czterema zaliczonymi testami, rura powrotna jest oznaczona jako 2 rundy poprawek, a po prawej wypełnia się działający prototyp.",
   "A quay at night. A crane lifts a pink container off a ship. In the middle a vendor record shows form fields for Denmark: two are marked as changed and one is dashed because the ruleset leaves it out. On the right a gate with two lamps, maker and checker, opens its barrier to the master data once both are green.":
@@ -83,8 +76,6 @@ export const pl: Record<string, string> = {
   Accessibility: "Dostępność",
   "Adoption audit": "Audyt wdrożenia",
   "Agent pipelines": "Potoki agentów",
-  "Agent pipelines inside the software lifecycle, the design systems they build from, and customer-facing products with around a million visits a day. Built at Grundfos, Maersk and VML MAP, and in my own time.":
-    "Potoki agentów w cyklu wytwarzania oprogramowania, design systemy, z których budują, i produkty dla klientów z około milionem wizyt dziennie. Zbudowane w Grundfosie, Maersku i VML MAP oraz po godzinach.",
   "Agent skills": "Skille dla agentów",
   "Agents build from it": "Agenci z niego budują",
   "Agents run the app themselves and show that a change works, with evidence a person can look at.":
@@ -171,13 +162,9 @@ export const pl: Record<string, string> = {
     "Najpierw pięć warstw zaufania: kod, analiza statyczna, weryfikacja, proza i review człowieka. Na nich system agentów zamienia specyfikację w pull requesty, przechodząc przez trzy hamulce. Każdy przebieg kończy się triażem tego, co poszło nie tak, więc fabryka z czasem staje się coraz lepsza.",
   "Flip the badge to show contact details": "Odwróć identyfikator, aby zobaczyć dane kontaktowe",
   "Foundations first": "Najpierw fundamenty",
-  "Framework-agnostic web components from one token source for 5 brands, light and dark, 3 densities. I was a developer on it from its early days, with 2,600+ commits, and I led the v1 to v2 upgrade.":
-    "Niezależne od frameworka web componenty z jednego źródła tokenów dla 5 marek, w trybie jasnym i ciemnym, w 3 gęstościach. Rozwijałem go od początku, mam w nim ponad 2600 commitów i prowadziłem przejście z v1 na v2.",
   "Framework-agnostic, so the same 70 components run in 467+ UI repositories.":
     "Niezależne od frameworka, więc te same 70 komponentów działa w ponad 467 repozytoriach UI.",
   Fri: "Pt",
-  "GDS Studio and the software factory built for it: a spec goes in, pull requests for review come out. The Component Factory does the same for design system components.":
-    "GDS Studio i zbudowana dla niego fabryka oprogramowania: na wejściu specyfikacja, na wyjściu pull requesty do review. Component Factory robi to samo dla komponentów design systemu.",
   "GDS Studio builds its prototypes from these components and tokens, and the Component Factory adds new components to it.":
     "GDS Studio buduje prototypy z tych komponentów i tokenów, a Component Factory dodaje do niego nowe komponenty.",
   "Get in touch": "Napisz do mnie",
@@ -192,19 +179,8 @@ export const pl: Record<string, string> = {
   "How it works": "Jak to działa",
   "Human review": "Review człowieka",
   "I led the upgrade from v1 to v2.": "Prowadziłem aktualizację z v1 na v2.",
-  "I ship software": "Tworzę software",
-  "I started in full-stack agency work at VML MAP, spent three years at Maersk on the design system and customer-facing products, and I'm now the lead developer in a team of 5 on the design system at Grundfos. That is where I put agents into the software lifecycle: factories that turn tickets and designs into pull requests for review, and a design system agents can build from.":
-    "Zaczynałem jako full-stack developer w agencji VML MAP, potem przez trzy lata w Maersku pracowałem nad design systemem i produktami dla klientów, a dziś jestem lead developerem w pięcioosobowym zespole design systemu w Grundfosie. To tam wprowadzam agentów do cyklu wytwarzania oprogramowania: fabryki, które zamieniają zadania i projekty w pull requesty do review, oraz design system, z którego agenci mogą budować.",
-  "I talked with the business people about what the app had to do, turned that into requirements, and built it: the RESTful APIs, the ruleset UI and the approval workflow.":
-    "Rozmawiałem z biznesem o tym, co aplikacja ma robić, zamieniłem to w wymagania i ją zbudowałem: RESTful API, UI zestawów reguł i proces akceptacji.",
-  "I took what the business needed from the app, turned it into requirements, and built it: the RESTful APIs and the UI on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.":
-    "Zebrałem to, czego biznes potrzebował od aplikacji, zamieniłem to w wymagania i zbudowałem ją: RESTful API i UI na silniku reguł, który w trakcie działania decyduje, dla każdego kraju i podmiotu, jakie pola istnieją i jak są walidowane. Silnik delty pokazuje akceptującym dokładnie, co się zmieniło.",
   "I'm a lead software engineer in Copenhagen with 7 years of shipping production systems for large organisations.":
     "Jestem lead software engineerem w Kopenhadze. Od 7 lat dostarczam systemy produkcyjne dla dużych organizacji.",
-  "I'm a lead software engineer in Copenhagen. I put AI agents into the software lifecycle and the design system, with checks and evals that make their work safe to ship.":
-    "Jestem lead software engineerem w Kopenhadze. Wprowadzam agentów AI do cyklu wytwarzania oprogramowania i do design systemu, razem z testami i ewaluacjami, dzięki którym ich pracę można bezpiecznie wdrożyć.",
-  "If you need AI agents in your software lifecycle, agents that run in production, a design system, or simply high-quality software, let's talk!":
-    "Jeśli potrzebujesz agentów AI w cyklu wytwarzania oprogramowania, agentów działających na produkcji, design systemu albo po prostu dobrego oprogramowania, porozmawiajmy!",
   "It feeds 5 brands, light and dark, in 3 densities.": "Zasila 5 marek, w trybie jasnym i ciemnym, w 3 gęstościach.",
   "JEV on the chats": "JEV na rozmowach",
   "Jan 2020 to Nov 2021": "sty 2020 – lis 2021",
@@ -213,13 +189,8 @@ export const pl: Record<string, string> = {
   Keywords: "Słowa kluczowe",
   "LINE M · CPH": "LINIA M · CPH",
   Languages: "Języki",
-  "Lead developer in a team of 5 on a design system built from zero.":
-    "Lead developer w pięcioosobowym zespole design systemu budowanego od zera.",
-  "Lead software engineer in Copenhagen. I put AI agents into the software lifecycle and the design system, with checks and evals that make their work safe to ship.":
-    "Lead software engineer w Kopenhadze. Wprowadzam agentów AI do cyklu wytwarzania oprogramowania i do design systemu, razem z testami i ewaluacjami, dzięki którym ich pracę można bezpiecznie wdrożyć.",
   "Led technical interviews and mentored a junior developer to key contributor.":
     "Prowadziłem rozmowy techniczne i pomogłem juniorowi wyrosnąć na kluczowego członka zespołu.",
-  "Line M · Copenhagen · 2020 to now": "Linia M · Kopenhaga · od 2020",
   "Links each component in Figma to its code, so a design points at the real component.":
     "Łączy każdy komponent w Figmie z jego kodem, więc projekt wskazuje na prawdziwy komponent.",
   "Lint rules, types, tests and CI. When I correct an agent, I turn the correction into a check, so it holds for every agent after it.":
@@ -229,8 +200,6 @@ export const pl: Record<string, string> = {
   "Local LLMs": "Lokalne LLM-y",
   "MCP server": "Serwer MCP",
   "Made for agents": "Stworzony dla agentów",
-  "Maersk Design System: 70 web components in 467+ repositories.":
-    "Maersk Design System: 70 web componentów w ponad 467 repozytoriach.",
   "Maersk · 2021 to 2024": "Maersk · 2021–2024",
   Main: "Główna",
   "Maker-checker approvals": "Akceptacje maker-checker",
@@ -263,18 +232,12 @@ export const pl: Record<string, string> = {
   "One token source": "Jedno źródło tokenów",
   "One token source, five brands, any framework.": "Jedno źródło tokenów, pięć marek, dowolny framework.",
   "Open Mylder": "Otwórz Myldera",
-  "Open to lead, staff and senior software engineering roles where AI agents become part of how the team ships. Copenhagen or remote.":
-    "Jestem otwarty na role lead, staff i senior software engineer tam, gdzie agenci AI stają się częścią tego, jak zespół dostarcza oprogramowanie. Kopenhaga albo zdalnie.",
   "Own time": "Po godzinach",
   "Own time · 2026": "Po godzinach · 2026",
   "PARTS LIST": "LISTA CZĘŚCI",
   Patterns: "Wzorce",
   "Pause motion": "Zatrzymaj animacje",
   "Perron docs": "Dokumentacja Perrona",
-  "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.":
-    "Perron to design system open source z serwerem MCP, więc agenci kodujący mogą czytać go bezpośrednio. Mylder pokazuje autobusy, S-tog, metro i pociągi Kopenhagi na jednej mapie na żywo i uczciwie mówi, jak świeża jest każda pozycja. Zbudowane w pojedynkę z agentami kodującymi.",
-  "Perron ships tokens, components and patterns with an MCP server, so coding agents can read the system directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.":
-    "Perron dostarcza tokeny, komponenty i wzorce razem z serwerem MCP, więc agenci kodujący mogą czytać system bezpośrednio. Mylder pokazuje autobusy, S-tog, metro i pociągi Kopenhagi na jednej mapie na żywo i uczciwie mówi, jak świeża jest każda pozycja. Zbudowane w pojedynkę z agentami kodującymi.",
   "Play motion": "Wznów animacje",
   "Port calls": "Zawinięcia",
   "Privacy: this site counts visits with Vercel Web Analytics. It sets no cookies and stores nothing on your device, and it cannot tell who you are.":
@@ -315,7 +278,6 @@ export const pl: Record<string, string> = {
   "Shows approvers exactly what changed.": "Pokazuje akceptującym dokładnie, co się zmieniło.",
   Skills: "Skille",
   "Software factory": "Fabryka oprogramowania",
-  "Software, and the factories that build it.": "Oprogramowanie i fabryki, które je budują.",
   "Solo, with coding agents": "Solo, z agentami kodującymi",
   "Source Capture": "Zbieracz źródeł",
   "Spec to pull request": "Od specyfikacji do pull requesta",
@@ -336,9 +298,7 @@ export const pl: Record<string, string> = {
   "The design system: tokens, components and patterns, with an MCP server that coding agents read directly.":
     "Design system: tokeny, komponenty i wzorce, z serwerem MCP, który agenci kodujący czytają bezpośrednio.",
   "The journey so far.": "Dotychczasowa trasa.",
-  "The live map built on Perron: buses, S-tog, metro and trains in one place.":
-    "Mapa na żywo zbudowana na Perronie: autobusy, S-tog, metro i pociągi w jednym miejscu.",
-  "The man in the loop.": "Człowiek w pętli.",
+  "A product engineer at heart.": "Product engineer z zamiłowania.",
   "The most expensive layer, so it comes last. The four layers under it leave a person less to catch.":
     "Najdroższa warstwa, więc jest ostatnia. Cztery warstwy pod nią sprawiają, że człowiek ma mniej do wyłapania.",
   "The page": "Strona",
@@ -366,16 +326,11 @@ export const pl: Record<string, string> = {
   "Two brand builds": "Dwie wersje marek",
   "Two projects, one system": "Dwa projekty, jeden system",
   "UI repositories audited weekly": "repozytoriów UI audytowanych co tydzień",
-  "UI repositories on the Maersk Design System, which I helped build from its early days":
-    "repozytoriów UI korzysta z Maersk Design System, który współtworzyłem od początku",
   "Underneath, a stack of five layers of trust, built from the bottom up: the codebase, static analysis, verification, prose and human review. On top of it, the software factory as one long pipe. A spec becomes tickets, an implementer pump builds each ticket test-first, and three brakes sit on the pipe: checks, review and verdict. A return pipe under them is marked rework, two rounds at most. A hand valve marked human review leads to a pull request, and a pipe marked triage after every run leads from there back to the factory. A tag in the corner names the side line, the Component Factory, with 35 components merged.":
     "Na dole stos pięciu warstw zaufania, budowanych od spodu: kod, analiza statyczna, weryfikacja, proza i review człowieka. Na nim fabryka oprogramowania jako jedna długa rura. Specyfikacja zamienia się w zadania, pompa implementera buduje każde zadanie zaczynając od testów, a na rurze siedzą trzy hamulce: kontrole, review i werdykt. Rura powrotna pod nimi jest oznaczona jako poprawki, maksymalnie dwie rundy. Zawór ręczny z napisem review człowieka prowadzi do pull requesta, a stamtąd rura z napisem triaż po każdym przebiegu wraca do fabryki. Etykieta w rogu nazywa linię boczną, Component Factory, z 35 scalonymi komponentami.",
   "Underneath, the five layers of trust the factory stands on, built from the bottom up. On top, the factory: a spec, its tickets, the implementer, three brakes and the human review. The triage pipe carries what a run learned back into the layers.":
     "Na dole pięć warstw zaufania, na których stoi fabryka, budowanych od spodu. Na górze fabryka: specyfikacja, jej zadania, implementer, trzy hamulce i review człowieka. Rura triażu zanosi to, czego nauczył się przebieg, z powrotem do warstw.",
-  "VML MAP · 2020 to 2021": "VML MAP · 2020–2021",
   Validator: "Walidator",
-  "Vendor Master Data: APIs, ruleset UI and approval workflow.":
-    "Vendor Master Data: API, UI zestawów reguł i proces akceptacji.",
   Verified: "Zweryfikowano",
   "Vessel 1": "Statek 1",
   "Vessel 2": "Statek 2",
@@ -423,10 +378,6 @@ export const pl: Record<string, string> = {
   codebase: "kod",
   commits: "commitów",
   components: "komponentów",
-  "components in the Grundfos design system, where I'm the lead developer in a team of 5":
-    "komponentów w design systemie Grundfosa, gdzie jestem lead developerem w pięcioosobowym zespole",
-  "components merged by my Component Factory, each in about 60 minutes":
-    "komponenty scalone przez moją Component Factory, każdy w około 60 minut",
   "components merged by the Component Factory": "komponenty scalone przez Component Factory",
   "cut small": "małe",
   "dashed: not in this ruleset": "przerywane: poza regułami",
@@ -494,7 +445,6 @@ export const pl: Record<string, string> = {
   verification: "weryfikacja",
   verified: "zweryfikowano",
   visitor: "gość",
-  "with AI agents.": "z agentami AI.",
   "working prototype": "działający prototyp",
   "years shipping production systems for large organisations":
     "lat dostarczania systemów produkcyjnych dla dużych organizacji",
@@ -547,13 +497,8 @@ export const pl: Record<string, string> = {
   "My own projects, Perron, Mylder and the live market view, are public and built solo with coding agents, so you can see how I work.":
     "Moje własne projekty, Perron, Mylder i widok rynku na żywo, są publiczne i zbudowane w pojedynkę z agentami kodującymi, więc możesz zobaczyć, jak pracuję.",
   "What I'm looking for": "Czego szukam",
-  "A senior or lead frontend role, where the interface has to be fast, accessible and built on a design system. I like owning a product area end to end, working closely with designers, and bringing coding agents into how a team ships.":
-    "Roli senior lub lead frontend, w której interfejs ma być szybki, dostępny i zbudowany na design systemie. Lubię odpowiadać za obszar produktu od początku do końca, pracować blisko z projektantami i wprowadzać agentów kodujących do tego, jak zespół dostarcza oprogramowanie.",
   "Open to": "Szukam",
-  "Senior and lead frontend roles, in Copenhagen or remote": "Ról senior i lead frontend, w Kopenhadze albo zdalnie",
   Elsewhere: "Gdzie indziej",
-  "Open to senior and lead frontend roles, in Copenhagen or remote.":
-    "Szukam ról senior i lead frontend, w Kopenhadze albo zdalnie.",
   "LinkedIn profile (opens in a new tab)": "Profil na LinkedIn (otwiera się w nowej karcie)",
   "← All projects": "← Wszystkie projekty",
   "More projects": "Więcej projektów",
@@ -566,43 +511,131 @@ export const pl: Record<string, string> = {
   "Lead Software Engineer at Grundfos, and my own idea.": "Lead Software Engineer w Grundfos, i mój własny pomysł.",
   "About 500 prototypes so far, used by 20 to 25 designers: minutes instead of hours.":
     "Około 500 prototypów, używany przez 20 do 25 projektantów: minuty zamiast godzin.",
-  "Multi-agent loop, React prototypes, a sandbox with no network, an eval harness.":
-    "Pętla wielu agentów, prototypy w React, sandbox bez sieci, zestaw ewaluacji.",
   "Senior Software Engineer at Maersk.": "Senior Software Engineer w Maersk.",
   "One of the most visited pages on Maersk.com, with around a million visits a day. I ran its first A/B experiments.":
     "Jedna z najczęściej odwiedzanych stron Maersk.com, z około milionem wizyt dziennie. Prowadziłem jej pierwsze eksperymenty A/B.",
-  "Vue 3, two brand builds, embeddable views.": "Vue 3, dwie wersje marek, widoki do osadzenia.",
-  "Senior Software Engineer at Maersk: requirements with the business, then the APIs and the UI.":
-    "Senior Software Engineer w Maersk: wymagania z biznesem, potem API i interfejs.",
   "Maker-checker approvals, with a delta engine that shows approvers exactly what changed.":
     "Zatwierdzanie na cztery oczy, z silnikiem różnic, który pokazuje zatwierdzającym dokładnie, co się zmieniło.",
-  ".NET and RESTful APIs, a ruleset engine.": ".NET i REST API, silnik reguł.",
-  "Senior Software Engineer at Maersk, on the system from its early days. I led the v1 to v2 upgrade.":
-    "Senior Software Engineer w Maersk, przy systemie od jego początków. Prowadziłem migrację z v1 do v2.",
   "70 components in 467+ UI repositories, 90% adoption, 2,600+ commits of mine.":
     "70 komponentów w 467+ repozytoriach UI, 90% adopcji, ponad 2600 moich commitów.",
-  "Web components, one token source, 5 brands, 3 densities.":
-    "Web components, jedno źródło tokenów, 5 marek, 3 gęstości.",
   "Lead developer in a team of 5 at Grundfos.": "Lead developer w pięcioosobowym zespole w Grundfos.",
-  "Built from zero: 65 components, used in 80% of repositories, audited weekly across 30 UI repositories.":
-    "Zbudowany od zera: 65 komponentów, używany w 80% repozytoriów, co tydzień audyt 30 repozytoriów UI.",
   "React Aria, registries, a validator, an MCP server, agent skills, codemods.":
     "React Aria, rejestry, walidator, serwer MCP, skille dla agentów, codemody.",
   "Solo, with coding agents, in my own time.": "Solo, z agentami kodującymi, po godzinach.",
   "Live at market.marcinsieradzki.com, with no chart library and its rendering performance measured.":
     "Działa na market.marcinsieradzki.com, bez biblioteki wykresów, z zmierzoną wydajnością renderowania.",
   "React, TypeScript, canvas, a Web Worker.": "React, TypeScript, canvas, Web Worker.",
-  "Full-stack Developer at VML MAP. I mentored two interns.":
-    "Full-stack Developer w VML MAP. Byłem mentorem dwojga stażystów.",
   "Micro-frontends that each team deploys on its own, and 35% smaller bundles.":
     "Mikrofrontendy, które każdy zespół wdraża sam, i bundle mniejsze o 35%.",
   "Vue 2, .NET APIs, Azure Functions, WebSockets.": "Vue 2, API w .NET, Azure Functions, WebSockety.",
-  "Perron: open source, 54 components and 284 tokens. Mylder: Copenhagen's buses, S-tog, metro and trains on one live map.":
-    "Perron: open source, 54 komponenty i 284 tokeny. Mylder: autobusy, S-tog, metro i pociągi Kopenhagi na jednej mapie na żywo.",
   "Design tokens, an MCP server, a live map.": "Tokeny projektowe, serwer MCP, mapa na żywo.",
   "Lead Software Engineer at Grundfos.": "Lead Software Engineer w Grundfos.",
   "The Component Factory has merged 35 components, each in about 60 minutes.":
     "Component Factory scaliła 35 komponentów, każdy w około 60 minut.",
   "Agent pipelines on five layers of trust, three brakes, human review.":
     "Potoki agentów na pięciu warstwach zaufania, trzy hamulce, review człowieka.",
+  "Senior Software Engineer at Maersk. I led its product development and built it full stack.":
+    "Senior Software Engineer w Maersk. Prowadziłem rozwój produktu i zbudowałem go full stack.",
+  "Framework-agnostic Lit web components from one token source for 5 brands, light and dark, 3 densities. I worked on it from its early days as its third-largest contributor, with 2,600+ commits, and I led the v1 to v2 upgrade.":
+    "Niezależne od frameworka web componenty w Lit z jednego źródła tokenów dla 5 marek, w trybie jasnym i ciemnym, w 3 gęstościach. Pracowałem nad nim od początku jako trzeci największy kontrybutor, z ponad 2600 commitami, i prowadziłem przejście z v1 na v2.",
+  "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder is an open-source demo built on it: Copenhagen's buses, S-tog, metro and trains on one live map, honest about how fresh each position is. Built solo with coding agents.":
+    "Perron to design system open source z serwerem MCP, więc agenci kodujący mogą czytać go bezpośrednio. Mylder to zbudowane na nim demo open source: autobusy, S-tog, metro i pociągi Kopenhagi na jednej mapie na żywo, z uczciwą informacją, jak świeża jest każda pozycja. Zbudowane w pojedynkę z agentami kodującymi.",
+  "Vendor Management: I led its product development and built it full stack, from PostgreSQL migrations to .NET APIs and the UI.":
+    "Vendor Management: prowadziłem rozwój produktu i zbudowałem go full stack, od migracji PostgreSQL po API w .NET i interfejs.",
+  "Its third-largest contributor, on the system from its early days, with 2,600+ commits.":
+    "Trzeci największy kontrybutor, przy systemie od początku, z ponad 2600 commitami.",
+  "I'm a lead software engineer in Copenhagen. I build apps and the design systems behind them, and I work AI-native, with coding agents, checks and evals in how I ship.":
+    "Jestem lead software engineerem w Kopenhadze. Buduję aplikacje i design systemy, na których stoją, a pracuję AI-native: z agentami kodującymi, testami i ewaluacjami.",
+  "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 292 tokens, 55 components, 14 patterns and 4 languages.":
+    "Przekrój przez Kopenhagę nocą: S-tog na wiadukcie, żółty autobus na ulicy i metro na peronie poniżej. Każdy pojazd ma znacznik pozycji, który mówi, jak świeża jest, a tablica odjazdów pokazuje 292 tokeny, 55 komponentów, 14 wzorców i 4 języki.",
+  "I started at Wunderman Nordic, first as a campaign specialist and then as a full-stack developer. At Maersk I built Schedules, one of the most visited pages on Maersk.com, led the product development of Vendor Management and built it full stack, and was the third-largest contributor to the Maersk Design System. At Grundfos I'm the lead developer in a team of 5: we built the Grundfos design system from zero, and I came up with GDS Studio, a desktop app that turns a designer's description into a working prototype.":
+    "Zaczynałem w Wunderman Nordic, najpierw jako campaign specialist, potem jako full-stack developer. W Maersku zbudowałem Schedules, jedną z najczęściej odwiedzanych stron Maersk.com, prowadziłem rozwój produktu Vendor Management i zbudowałem go full stack, a w Maersk Design System byłem trzecim największym kontrybutorem. W Grundfosie jestem lead developerem w pięcioosobowym zespole: zbudowaliśmy od zera design system Grundfosa, a ja wymyśliłem GDS Studio, aplikację desktopową, która zamienia opis projektanta w działający prototyp.",
+  "Senior and lead roles in frontend, full-stack, product and AI engineering, in Copenhagen or remote":
+    "Ról senior i lead we frontendzie, full-stacku, product i AI engineeringu, w Kopenhadze albo zdalnie",
+  "If you need an app built end to end, a design system, AI agents in your software lifecycle or agents that run in production, let's talk!":
+    "Jeśli potrzebujesz aplikacji zbudowanej od początku do końca, design systemu, agentów AI w cyklu wytwarzania oprogramowania albo agentów działających na produkcji, porozmawiajmy!",
+  "292 tokens": "292 tokeny",
+  "prototypes made by designers in GDS Studio, the AI prototyping app I came up with":
+    "prototypów zrobionych przez projektantów w GDS Studio, aplikacji do prototypowania z AI, którą wymyśliłem",
+  "full stack": "full stack",
+  "Lead developer in a team of 5 on the Grundfos design system, built from zero: 65 React components on React Aria, used in 80% of repositories.":
+    "Lead developer w pięcioosobowym zespole design systemu Grundfosa, zbudowanego od zera: 65 komponentów React na React Aria, używanych w 80% repozytoriów.",
+  "An open-source demo built on Perron: buses, S-tog, metro and trains on one live map.":
+    "Demo open source zbudowane na Perronie: autobusy, S-tog, metro i pociągi na jednej mapie na żywo.",
+  "React components in the Grundfos design system, built from zero and used in 80% of repositories":
+    "komponentów React w design systemie Grundfosa, zbudowanym od zera i używanym w 80% repozytoriów",
+  "Perron ships tokens, components and patterns with an MCP server, so coding agents can read the system directly. Mylder is an open-source demo built on it: Copenhagen's buses, S-tog, metro and trains on one live map, honest about how fresh each position is. Built solo with coding agents.":
+    "Perron dostarcza tokeny, komponenty i wzorce razem z serwerem MCP, więc agenci kodujący mogą czytać system bezpośrednio. Mylder to zbudowane na nim demo open source: autobusy, S-tog, metro i pociągi Kopenhagi na jednej mapie na żywo, z uczciwą informacją, jak świeża jest każda pozycja. Zbudowane w pojedynkę z agentami kodującymi.",
+  "Built from zero: 65 React components, used in 80% of repositories, audited weekly across 30 UI repositories.":
+    "Zbudowany od zera: 65 komponentów React, używany w 80% repozytoriów, co tydzień audyt 30 repozytoriów UI.",
+  "Maersk Design System: third-largest contributor, 70 web components in 467+ repositories.":
+    "Maersk Design System: trzeci największy kontrybutor, 70 web componentów w ponad 467 repozytoriach.",
+  "Perron: open source, 55 components, 14 patterns and 292 tokens. Mylder: an open-source demo with Copenhagen's buses, S-tog, metro and trains on one live map.":
+    "Perron: open source, 55 komponentów, 14 wzorców i 292 tokeny. Mylder: demo open source z autobusami, S-tog, metrem i pociągami Kopenhagi na jednej mapie na żywo.",
+  "visits a day on Schedules, one of the most visited pages on Maersk.com":
+    "wizyt dziennie na Schedules, jednej z najczęściej odwiedzanych stron Maersk.com",
+  "GDS Studio, my own idea: a React, Node.js and Electron desktop app where 20 to 25 designers build working prototypes in minutes instead of hours.":
+    "GDS Studio, mój własny pomysł: aplikacja desktopowa w React, Node.js i Electronie, w której 20 do 25 projektantów buduje działające prototypy w minuty zamiast godzin.",
+  "Vue 3 and TypeScript, two brand builds, embeddable views.":
+    "Vue 3 i TypeScript, dwie wersje marek, widoki do osadzenia.",
+  "~1M": "~1 mln",
+  "Lead software engineer in Copenhagen. I build apps and design systems, and I work AI-native, with coding agents, checks and evals in how I ship.":
+    "Lead software engineer w Kopenhadze. Buduję aplikacje i design systemy, a pracuję AI-native: z agentami kodującymi, testami i ewaluacjami.",
+  "Campaign Specialist, then Full-stack Developer from Jan 2020":
+    "Campaign Specialist, od sty 2020 Full-stack Developer",
+  "Nov 2018 to Nov 2021": "lis 2018 – lis 2021",
+  "I build apps": "Buduję aplikacje",
+  "Lit web components, one token source, 5 brands, 3 densities.":
+    "Web componenty w Lit, jedno źródło tokenów, 5 marek, 3 gęstości.",
+  "The app for Maersk's supplier records. I led its product development and built it full stack: the PostgreSQL migrations, the .NET APIs and the UI, on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.":
+    "Aplikacja do danych dostawców Maerska. Prowadziłem rozwój produktu i zbudowałem ją full stack: migracje PostgreSQL, API w .NET i interfejs, na silniku reguł, który w trakcie działania decyduje, dla każdego kraju i podmiotu, jakie pola istnieją i jak są walidowane. Silnik delty pokazuje akceptującym dokładnie, co się zmieniło.",
+  "The software factory built for GDS Studio: a spec goes in, pull requests for review come out. The Component Factory does the same for design system components.":
+    "Fabryka oprogramowania zbudowana dla GDS Studio: na wejściu specyfikacja, na wyjściu pull requesty do review. Component Factory robi to samo dla komponentów design systemu.",
+  "PostgreSQL, .NET and RESTful APIs, a ruleset engine.": "PostgreSQL, .NET i REST API, silnik reguł.",
+  "Senior Software Engineer at Maersk, and the system's third-largest contributor. I led the v1 to v2 upgrade.":
+    "Senior Software Engineer w Maersk i trzeci największy kontrybutor systemu. Prowadziłem migrację z v1 do v2.",
+  "and design systems.": "i design systemy.",
+  "Wunderman Nordic · 2020 to 2021": "Wunderman Nordic · 2020–2021",
+  "55 components": "55 komponentów",
+  "I led the product development: I worked out with the business what the app had to do and turned it into requirements. Then I built it full stack: the PostgreSQL migrations, the RESTful .NET APIs, the ruleset UI and the approval workflow.":
+    "Prowadziłem rozwój produktu: ustaliłem z biznesem, co aplikacja ma robić, i zamieniłem to w wymagania. Potem zbudowałem ją full stack: migracje PostgreSQL, RESTful API w .NET, UI zestawów reguł i proces akceptacji.",
+  "Apps, one of them with around a million visits a day, the design systems they are built from, and AI agents inside the software lifecycle. Built at Grundfos, Maersk and Wunderman Nordic, and in my own time.":
+    "Aplikacje, w tym jedna z około milionem wizyt dziennie, design systemy, z których są zbudowane, i agenci AI w cyklu wytwarzania oprogramowania. Zbudowane w Grundfosie, Maersku i Wunderman Nordic oraz po godzinach.",
+  "65 React components": "65 komponentów React",
+  "React, Node.js and Electron. A multi-agent loop, a sandbox with no network, an eval harness.":
+    "React, Node.js i Electron. Pętla wielu agentów, sandbox bez sieci, zestaw ewaluacji.",
+  "Line M · Copenhagen · 2018 to now": "Linia M · Kopenhaga · od 2018",
+  "A senior or lead role in frontend, full-stack or product engineering, or in AI engineering. I like owning a product area end to end, working closely with designers on interfaces that are fast, accessible and built on a design system, and bringing coding agents into how a team ships.":
+    "Roli senior lub lead we frontendzie, full-stacku albo product engineeringu, albo w AI engineeringu. Lubię odpowiadać za obszar produktu od początku do końca, pracować blisko z projektantami nad interfejsami, które są szybkie, dostępne i zbudowane na design systemie, i wprowadzać agentów kodujących do tego, jak zespół dostarcza oprogramowanie.",
+  "Open to senior and lead roles in frontend, full-stack and product engineering, and in AI engineering. Copenhagen or remote.":
+    "Jestem otwarty na role senior i lead we frontendzie, full-stacku i product engineeringu oraz w AI engineeringu. Kopenhaga albo zdalnie.",
+  "Full-stack Developer at Wunderman Nordic. I mentored two interns.":
+    "Full-stack Developer w Wunderman Nordic. Byłem mentorem dwojga stażystów.",
+  "Apps, design systems, and the agents that help build them.":
+    "Aplikacje, design systemy i agenci, którzy pomagają je budować.",
+  "led product development": "prowadziłem rozwój produktu",
+  "I work AI-native. Coding agents are part of how I ship, with the checks and evals that make their work safe: factories that turn tickets and designs into pull requests for review, and design systems agents can build from.":
+    "Pracuję AI-native. Agenci kodujący są częścią tego, jak dostarczam oprogramowanie, razem z testami i ewaluacjami, dzięki którym ich pracę można bezpiecznie wdrożyć: fabryki, które zamieniają zadania i projekty w pull requesty do review, oraz design systemy, z których agenci mogą budować.",
+  "Schedules on Maersk.com, one of its most visited pages, with around a million visits a day. Built in Vue 3 and TypeScript at Maersk.":
+    "Schedules na Maersk.com, jedna z najczęściej odwiedzanych stron, z około milionem wizyt dziennie. Zbudowane w Vue 3 i TypeScript w Maersku.",
+  "Vendor Management, the app for Maersk's supplier records. I led its product development and built it full stack, from PostgreSQL to the UI.":
+    "Vendor Management, aplikacja do danych dostawców Maerska. Prowadziłem rozwój produktu i zbudowałem ją full stack, od PostgreSQL po interfejs.",
+  "GDS Studio, my own idea at Grundfos: a desktop app where designers describe a screen and AI agents build a working React prototype in minutes.":
+    "GDS Studio, mój pomysł w Grundfosie: aplikacja desktopowa, w której projektant opisuje ekran, a agenci AI w kilka minut budują działający prototyp w React.",
+  "The Grundfos design system, built from zero on React Aria: 65 React components used in 80% of repositories, made for people and coding agents.":
+    "Design system Grundfosa, zbudowany od zera na React Aria: 65 komponentów React używanych w 80% repozytoriów, dla ludzi i agentów kodujących.",
+  "The Maersk Design System: 70 Lit web components in 467+ UI repositories, with 90% adoption. I was its third-largest contributor.":
+    "Maersk Design System: 70 web componentów w Lit w ponad 467 repozytoriach UI, z 90% wdrożenia. Byłem jego trzecim największym kontrybutorem.",
+  "Perron, my open-source design system with an MCP server, and Mylder, an open-source demo map of Copenhagen's transit built on it.":
+    "Perron, mój design system open source z serwerem MCP, i Mylder, zbudowane na nim demo open source z mapą transportu Kopenhagi.",
+  "A system of agents at Grundfos that turns a spec into pull requests for review, on five layers of trust. Its Component Factory has merged 35 components.":
+    "System agentów w Grundfosie, który na pięciu warstwach zaufania zamienia specyfikację w pull requesty do review. Component Factory scaliła już 35 komponentów.",
+  "A live crypto market view: a candlestick chart drawn by hand on canvas, a live order book and Replay, with the market in a Web Worker.":
+    "Widok rynku kryptowalut na żywo: wykres świecowy rysowany ręcznie na canvasie, arkusz zleceń na żywo i powtórka, a rynek działa w Web Workerze.",
+  "Email marketing apps at Wunderman Nordic: Vue 2 micro-frontends on .NET APIs and Azure Functions, with 35% smaller bundles.":
+    "Aplikacje do e-mail marketingu w Wunderman Nordic: mikrofrontendy w Vue 2 na API w .NET i Azure Functions, z bundle mniejszymi o 35%.",
+  Menu: "Menu",
+  "Open to work · Copenhagen or remote": "Otwarty na oferty · Kopenhaga albo zdalnie",
+  "Senior and lead roles in frontend, full-stack, product and AI engineering.":
+    "Role senior i lead we frontendzie, full-stacku, product i AI engineeringu.",
 };

@@ -50,7 +50,7 @@ export function WorkView({ v, children }: { v: WorkVals; children?: ReactNode })
                 textWrap: "balance",
               }}
             >
-              {t("Software, and the factories that build it.")}
+              {t("Apps, design systems, and the agents that help build them.")}
             </h2>
           </div>
           <p
@@ -63,7 +63,7 @@ export function WorkView({ v, children }: { v: WorkVals; children?: ReactNode })
             }}
           >
             {t(
-              "Agent pipelines inside the software lifecycle, the design systems they build from, and customer-facing products with around a million visits a day. Built at Grundfos, Maersk and VML MAP, and in my own time.",
+              "Apps, one of them with around a million visits a day, the design systems they are built from, and AI agents inside the software lifecycle. Built at Grundfos, Maersk and Wunderman Nordic, and in my own time.",
             )}
           </p>
         </div>

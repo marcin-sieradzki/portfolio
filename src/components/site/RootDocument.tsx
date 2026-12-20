@@ -11,10 +11,10 @@ import "@/app/globals.css";
    lang attribute is right in the prerendered HTML. */
 
 /* The prototype's three families, self-hosted at build time. latin-ext carries the Polish letters. */
+/* The headline font is preloaded: the hero's h1 is set in it, and a late swap re-wraps the headline (layout shift). */
 const familjen = Familjen_Grotesk({
   variable: "--font-familjen",
   subsets: ["latin", "latin-ext"],
-  preload: false,
 });
 
 const schibsted = Schibsted_Grotesk({
@@ -31,11 +31,10 @@ const jetbrains = JetBrains_Mono({
 /* Title, description, canonical URL and the hreflang links to every language of the page. */
 export function siteMetadata(lang: Locale): Metadata {
   const t = translator(lang);
-  /* Name first (people search for it), then the role and the two specialisms the site is about. Under 65 characters,
-     so search results show it whole. */
+  /* Name first (people search for it), then the role and what the site is about, in the order the site tells it. */
   const title = SITE_TITLE;
   const description = t(
-    "Lead software engineer in Copenhagen. I put AI agents into the software lifecycle and the design system, with checks and evals that make their work safe to ship.",
+    "Lead software engineer in Copenhagen. I build apps and design systems, and I work AI-native, with coding agents, checks and evals in how I ship.",
   );
   return {
     metadataBase: new URL(SITE_URL),

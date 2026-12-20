@@ -10,6 +10,7 @@ export function CasePerronMylder() {
         {/* On a narrow screen the drawing keeps a readable size and scrolls sideways. */}
         <div
           className="cs-stage"
+          tabIndex={0}
           style={{
             position: "relative",
             overflowX: "auto",
@@ -31,7 +32,7 @@ export function CasePerronMylder() {
               preserveAspectRatio="xMidYMid slice"
               role="img"
               aria-label={t(
-                "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 284 tokens, 54 components, 14 patterns and 4 languages.",
+                "A cut through Copenhagen at night: an S-tog on a viaduct, a yellow bus on the street and a metro at the platform below. Each carries a position marker that says how fresh it is, and the departure board lists 292 tokens, 55 components, 14 patterns and 4 languages.",
               )}
               style={{ display: "block", width: "100%", height: "100%" }}
             >
@@ -747,7 +748,7 @@ export function CasePerronMylder() {
                 fontWeight="600"
                 style={{ fill: "var(--site-color-accent-yellow)" }}
               >
-                284
+                292
               </text>
               <rect
                 x="713"
@@ -787,7 +788,7 @@ export function CasePerronMylder() {
                 fontWeight="600"
                 style={{ fill: "var(--site-color-accent-yellow)" }}
               >
-                54
+                55
               </text>
               <rect
                 x="713"
@@ -1202,7 +1203,7 @@ export function CasePerronMylder() {
                 }}
               >
                 {t(
-                  "Perron ships tokens, components and patterns with an MCP server, so coding agents can read the system directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.",
+                  "Perron ships tokens, components and patterns with an MCP server, so coding agents can read the system directly. Mylder is an open-source demo built on it: Copenhagen's buses, S-tog, metro and trains on one live map, honest about how fresh each position is. Built solo with coding agents.",
                 )}
               </p>
             </section>
@@ -1283,7 +1284,7 @@ export function CasePerronMylder() {
                   <div style={{ display: "flex", flexDirection: "column", gap: "3px", minWidth: "0" }}>
                     <strong style={{ fontSize: "15.5px", lineHeight: "1.45", fontWeight: "700" }}>Mylder</strong>
                     <span style={{ fontSize: "15px", lineHeight: "1.55", color: "var(--perron-color-text-secondary)" }}>
-                      {t("The live map built on Perron: buses, S-tog, metro and trains in one place.")}
+                      {t("An open-source demo built on Perron: buses, S-tog, metro and trains on one live map.")}
                     </span>
                   </div>
                 </li>
@@ -1385,7 +1386,7 @@ export function CasePerronMylder() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  54
+                  55
                 </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>
@@ -1413,7 +1414,7 @@ export function CasePerronMylder() {
                     letterSpacing: "-0.78px",
                   }}
                 >
-                  284
+                  292
                 </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column-reverse", justifyContent: "flex-end", gap: "5px" }}>

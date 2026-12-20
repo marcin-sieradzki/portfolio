@@ -11,6 +11,7 @@ export function CaseSchedules() {
         {/* On a narrow screen the drawing keeps a readable size and scrolls sideways. */}
         <div
           className="cs-stage"
+          tabIndex={0}
           style={{
             position: "relative",
             overflowX: "auto",
@@ -888,6 +889,19 @@ export function CaseSchedules() {
                 }}
               >
                 Vue 3
+              </li>
+              <li
+                style={{
+                  padding: "3px 10px",
+                  borderRadius: "var(--perron-radius-full)",
+                  font: "600 11px/1.3 var(--perron-font-family-body)",
+                  letterSpacing: "0.88px",
+                  textTransform: "uppercase",
+                  border: "1px dashed var(--perron-color-border-strong)",
+                  color: "var(--perron-color-text-primary)",
+                }}
+              >
+                TypeScript
               </li>
               <li
                 style={{

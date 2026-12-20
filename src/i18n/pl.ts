@@ -595,8 +595,6 @@ export const pl: Record<string, string> = {
   "Senior Software Engineer at Maersk, and the system's third-largest contributor. I led the v1 to v2 upgrade.":
     "Senior Software Engineer w Maersk i trzeci największy kontrybutor systemu. Prowadziłem migrację z v1 do v2.",
   "and design systems.": "i design systemy.",
-  "Open to senior and lead roles in frontend, full-stack, product and AI engineering, in Copenhagen or remote.":
-    "Szukam ról senior i lead we frontendzie, full-stacku, product i AI engineeringu, w Kopenhadze albo zdalnie.",
   "Wunderman Nordic · 2020 to 2021": "Wunderman Nordic · 2020–2021",
   "55 components": "55 komponentów",
   "I led the product development: I worked out with the business what the app had to do and turned it into requirements. Then I built it full stack: the PostgreSQL migrations, the RESTful .NET APIs, the ruleset UI and the approval workflow.":
@@ -637,4 +635,7 @@ export const pl: Record<string, string> = {
   "Email marketing apps at Wunderman Nordic: Vue 2 micro-frontends on .NET APIs and Azure Functions, with 35% smaller bundles.":
     "Aplikacje do e-mail marketingu w Wunderman Nordic: mikrofrontendy w Vue 2 na API w .NET i Azure Functions, z bundle mniejszymi o 35%.",
   Menu: "Menu",
+  "Open to work · Copenhagen or remote": "Otwarty na oferty · Kopenhaga albo zdalnie",
+  "Senior and lead roles in frontend, full-stack, product and AI engineering.":
+    "Role senior i lead we frontendzie, full-stacku, product i AI engineeringu.",
 };

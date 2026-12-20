@@ -84,37 +84,43 @@ export function ContactView({ v }: { v: ContactVals }) {
                 "If you need an app built end to end, a design system, AI agents in your software lifecycle or agents that run in production, let's talk!",
               )}
             </p>
-            {/* Availability, so a recruiter knows at a glance that a message is welcome. */}
-            <p
-              style={{
-                margin: "0",
-                alignSelf: "flex-start",
-                display: "flex",
-                alignItems: "center",
-                gap: "10px",
-                padding: "8px 14px",
-                borderRadius: "var(--perron-radius-full)",
-                background: "var(--perron-color-surface-success)",
-                color: "var(--perron-color-text-success)",
-                fontSize: "15px",
-                lineHeight: "1.35",
-                fontWeight: "600",
-              }}
-            >
-              <span
-                aria-hidden="true"
+            {/* Availability, so a recruiter knows at a glance that a message is welcome: a status line, then the roles. */}
+            <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
+              <p
                 style={{
-                  flex: "none",
-                  width: "8px",
-                  height: "8px",
-                  borderRadius: "50%",
-                  background: "var(--perron-color-status-success)",
+                  margin: "0",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "8px",
+                  font: "600 13px/1.3 var(--perron-font-family-body)",
+                  letterSpacing: "0.88px",
+                  textTransform: "uppercase",
+                  color: "var(--perron-color-text-success)",
                 }}
-              />
-              {t(
-                "Open to senior and lead roles in frontend, full-stack, product and AI engineering, in Copenhagen or remote.",
-              )}
-            </p>
+              >
+                <span
+                  aria-hidden="true"
+                  style={{
+                    flex: "none",
+                    width: "8px",
+                    height: "8px",
+                    borderRadius: "50%",
+                    background: "var(--perron-color-status-success)",
+                  }}
+                />
+                {t("Open to work · Copenhagen or remote")}
+              </p>
+              <p
+                style={{
+                  margin: "0",
+                  fontSize: "16px",
+                  lineHeight: "1.5",
+                  color: "var(--perron-color-text-secondary)",
+                }}
+              >
+                {t("Senior and lead roles in frontend, full-stack, product and AI engineering.")}
+              </p>
+            </div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "8px" }}>
             <a

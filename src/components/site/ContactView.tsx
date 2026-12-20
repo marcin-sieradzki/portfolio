@@ -81,7 +81,7 @@ export function ContactView({ v }: { v: ContactVals }) {
               }}
             >
               {t(
-                "If you need AI agents in your software lifecycle, agents that run in production, a design system, or simply high-quality software, let's talk!",
+                "If you need an app built end to end, a design system, AI agents in your software lifecycle or agents that run in production, let's talk!",
               )}
             </p>
             {/* Availability, so a recruiter knows at a glance that a message is welcome. */}
@@ -111,7 +111,9 @@ export function ContactView({ v }: { v: ContactVals }) {
                   background: "var(--perron-color-status-success)",
                 }}
               />
-              {t("Open to senior and lead frontend roles, in Copenhagen or remote.")}
+              {t(
+                "Open to senior and lead roles in frontend, full-stack, product and AI engineering, in Copenhagen or remote.",
+              )}
             </p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "8px" }}>
@@ -446,7 +448,7 @@ export function ContactView({ v }: { v: ContactVals }) {
                                   border: "1px solid var(--perron-color-text-inverse)",
                                 }}
                               >
-                                {t("AI agents")}
+                                {t("Apps")}
                               </span>
                               <span
                                 style={{
@@ -470,7 +472,7 @@ export function ContactView({ v }: { v: ContactVals }) {
                                   border: "1px solid var(--perron-color-text-inverse)",
                                 }}
                               >
-                                {t("Apps")}
+                                {t("AI agents")}
                               </span>
                             </span>
                             <span

@@ -10,6 +10,7 @@ export function CaseMaerskDesignSystem() {
         {/* On a narrow screen the drawing keeps a readable size and scrolls sideways. */}
         <div
           className="cs-stage"
+          tabIndex={0}
           style={{
             position: "relative",
             overflowX: "auto",
@@ -1778,7 +1779,7 @@ export function CaseMaerskDesignSystem() {
                 }}
               >
                 {t(
-                  "Framework-agnostic web components from one token source for 5 brands, light and dark, 3 densities. I was a developer on it from its early days, with 2,600+ commits, and I led the v1 to v2 upgrade.",
+                  "Framework-agnostic Lit web components from one token source for 5 brands, light and dark, 3 densities. I worked on it from its early days as its third-largest contributor, with 2,600+ commits, and I led the v1 to v2 upgrade.",
                 )}
               </p>
             </section>
@@ -1896,7 +1897,7 @@ export function CaseMaerskDesignSystem() {
                       {t("Contributor")}
                     </strong>
                     <span style={{ fontSize: "15px", lineHeight: "1.55", color: "var(--perron-color-text-secondary)" }}>
-                      {t("A developer on the system from its early days, with 2,600+ commits.")}
+                      {t("Its third-largest contributor, on the system from its early days, with 2,600+ commits.")}
                     </span>
                   </div>
                 </li>

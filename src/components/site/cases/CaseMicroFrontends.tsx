@@ -10,6 +10,7 @@ export function CaseMicroFrontends() {
         {/* On a narrow screen the drawing keeps a readable size and scrolls sideways. */}
         <div
           className="cs-stage"
+          tabIndex={0}
           style={{
             position: "relative",
             overflowX: "auto",
@@ -731,7 +732,7 @@ export function CaseMicroFrontends() {
               color: "var(--perron-color-text-secondary)",
             }}
           >
-            <span>{t("VML MAP · 2020 to 2021")}</span>
+            <span>{t("Wunderman Nordic · 2020 to 2021")}</span>
           </div>
           <h2
             id="case-title-vml-map"
@@ -974,7 +975,9 @@ export function CaseMicroFrontends() {
                 >
                   {t("Where")}
                 </dt>
-                <dd style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.4", fontWeight: "600" }}>VML MAP</dd>
+                <dd style={{ margin: "0", fontSize: "15.5px", lineHeight: "1.4", fontWeight: "600" }}>
+                  Wunderman Nordic
+                </dd>
               </div>
               <div style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
                 <dt

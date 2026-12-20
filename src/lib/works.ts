@@ -43,14 +43,14 @@ export type AgentKey = keyof typeof AGENTS;
    sweep   the review line: it runs down or across the card, with this agent on it
    cursors who each cursor in build.curs is, and on which side of the pointer its name tag sits */
 export type ProjectId =
+  | "schedules"
+  | "vendor"
   | "studio"
   | "grundfos-ds"
   | "maersk-ds"
   | "perron-mylder"
-  | "market-view"
-  | "schedules"
-  | "vendor"
   | "factory"
+  | "market-view"
   | "vml-map";
 export interface WorkProject {
   id: ProjectId;
@@ -69,72 +69,17 @@ export interface WorkProject {
 
 export const PROJECTS: WorkProject[] = [
   {
-    id: "studio",
-    name: "GDS Studio",
-    kicker: "Grundfos · 2025 to now",
-    body: "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks the result. Designers refine it in a Figma-like workspace and share prototypes with clients. It also connects to the company's RAG and its customer feedback platform.",
-    chips: ["around 500 prototypes", "20 to 25 designers", "my own idea"],
-    summary: {
-      role: "Lead Software Engineer at Grundfos, and my own idea.",
-      result: "About 500 prototypes so far, used by 20 to 25 designers: minutes instead of hours.",
-      stack: "Multi-agent loop, React prototypes, a sandbox with no network, an eval harness.",
-    },
-    lead: "code",
-    sweep: { dir: "down", agent: "visual" },
-    cursors: [
-      { agent: "architect", side: "right" },
-      { agent: "code", side: "left" },
-      { agent: "test", side: "left" },
-    ],
-    build: {
-      n: 8,
-      color: "var(--site-color-accent-green)",
-      shell: ["dragTL", 1],
-      parts: { b: ["fade", 6], k: ["fade", 2], h: ["type", 3], p: ["wipe", 4], c: ["pop", 5] },
-      drag: 1,
-      curs: [
-        {
-          show: 1,
-          hide: 3,
-          path: [
-            [0, "2%", "3%"],
-            [1, "98%", "97%"],
-          ],
-        },
-        {
-          show: 2,
-          hide: 99,
-          path: [
-            [2, "8%", "21%"],
-            [3, "36%", "21%"],
-            [4, "50%", "48%"],
-            [8, "56%", "calc(100% - 20px)"],
-          ],
-        },
-        {
-          show: 4,
-          hide: 8,
-          path: [
-            [4, "14%", "84%"],
-            [5, "40%", "86%"],
-          ],
-        },
-      ],
-      sweep: 6,
-    },
-  },
-  {
     id: "schedules",
     name: "Schedules on Maersk.com",
     kicker: "Maersk · 2021 to 2024",
     body: "One of the most visited pages on Maersk.com: routes, vessel schedules and port calls. Two brand builds, with an embeddable version of every view, and the page's first A/B experiments.",
-    chips: ["around a million visits a day", "Vue 3"],
+    chips: ["around a million visits a day", "Vue 3", "TypeScript"],
     links: [{ href: "https://www.maersk.com/schedules", label: "maersk.com/schedules" }],
     summary: {
       role: "Senior Software Engineer at Maersk.",
       result:
         "One of the most visited pages on Maersk.com, with around a million visits a day. I ran its first A/B experiments.",
-      stack: "Vue 3, two brand builds, embeddable views.",
+      stack: "Vue 3 and TypeScript, two brand builds, embeddable views.",
     },
     lead: "research",
     sweep: { dir: "across", agent: "visual" },
@@ -174,14 +119,14 @@ export const PROJECTS: WorkProject[] = [
   },
   {
     id: "vendor",
-    name: "Vendor Master Data",
+    name: "Vendor Management",
     kicker: "Maersk · 2021 to 2024",
-    body: "I took what the business needed from the app, turned it into requirements, and built it: the RESTful APIs and the UI on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.",
-    chips: ["maker-checker approvals", ".NET APIs"],
+    body: "The app for Maersk's supplier records. I led its product development and built it full stack: the PostgreSQL migrations, the .NET APIs and the UI, on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.",
+    chips: ["led product development", "full stack", "maker-checker approvals"],
     summary: {
-      role: "Senior Software Engineer at Maersk: requirements with the business, then the APIs and the UI.",
+      role: "Senior Software Engineer at Maersk. I led its product development and built it full stack.",
       result: "Maker-checker approvals, with a delta engine that shows approvers exactly what changed.",
-      stack: ".NET and RESTful APIs, a ruleset engine.",
+      stack: "PostgreSQL, .NET and RESTful APIs, a ruleset engine.",
     },
     lead: "a11y",
     sweep: { dir: "down", agent: "visual" },
@@ -228,51 +173,58 @@ export const PROJECTS: WorkProject[] = [
     },
   },
   {
-    id: "maersk-ds",
-    name: "Maersk Design System",
-    kicker: "Maersk · 2021 to 2024",
-    body: "Framework-agnostic web components from one token source for 5 brands, light and dark, 3 densities. I was a developer on it from its early days, with 2,600+ commits, and I led the v1 to v2 upgrade.",
-    chips: ["70 components", "467+ repositories", "90% adoption"],
-    links: [{ href: "https://designsystem.maersk.com", label: "designsystem.maersk.com" }],
+    id: "studio",
+    name: "GDS Studio",
+    kicker: "Grundfos · 2025 to now",
+    body: "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks the result. Designers refine it in a Figma-like workspace and share prototypes with clients. It also connects to the company's RAG and its customer feedback platform.",
+    chips: ["around 500 prototypes", "20 to 25 designers", "my own idea"],
     summary: {
-      role: "Senior Software Engineer at Maersk, on the system from its early days. I led the v1 to v2 upgrade.",
-      result: "70 components in 467+ UI repositories, 90% adoption, 2,600+ commits of mine.",
-      stack: "Web components, one token source, 5 brands, 3 densities.",
+      role: "Lead Software Engineer at Grundfos, and my own idea.",
+      result: "About 500 prototypes so far, used by 20 to 25 designers: minutes instead of hours.",
+      stack: "React, Node.js and Electron. A multi-agent loop, a sandbox with no network, an eval harness.",
     },
-    lead: "test",
+    lead: "code",
     sweep: { dir: "down", agent: "visual" },
     cursors: [
-      { agent: "test", side: "right" },
-      { agent: "code", side: "right" },
+      { agent: "architect", side: "right" },
+      { agent: "code", side: "left" },
+      { agent: "test", side: "left" },
     ],
     build: {
-      n: 9,
-      color: "var(--site-color-accent-yellow)",
-      shell: ["wipeL", 1],
-      parts: { b: ["fade", 7], k: ["fade", 2], h: ["type", 3], p: ["wipe", 4], c: ["slideR", 5], x: ["fade", 6] },
-      drag: 0,
+      n: 8,
+      color: "var(--site-color-accent-green)",
+      shell: ["dragTL", 1],
+      parts: { b: ["fade", 6], k: ["fade", 2], h: ["type", 3], p: ["wipe", 4], c: ["pop", 5] },
+      drag: 1,
       curs: [
         {
           show: 1,
-          hide: 99,
+          hide: 3,
           path: [
-            [0, "2%", "48%"],
-            [1, "97%", "48%"],
-            [5, "30%", "74%"],
-            [6, "40%", "89%"],
-            [9, "56%", "calc(100% - 20px)"],
+            [0, "2%", "3%"],
+            [1, "98%", "97%"],
           ],
         },
         {
           show: 2,
-          hide: 6,
+          hide: 99,
           path: [
-            [2, "8%", "20%"],
-            [3, "74%", "20%"],
+            [2, "8%", "21%"],
+            [3, "36%", "21%"],
+            [4, "50%", "48%"],
+            [8, "56%", "calc(100% - 20px)"],
+          ],
+        },
+        {
+          show: 4,
+          hide: 8,
+          path: [
+            [4, "14%", "84%"],
+            [5, "40%", "86%"],
           ],
         },
       ],
-      sweep: 7,
+      sweep: 6,
     },
   },
   {
@@ -280,10 +232,11 @@ export const PROJECTS: WorkProject[] = [
     name: "Grundfos design system",
     kicker: "Grundfos · Dec 2024 to now",
     body: "Built from zero on React Aria, and made for agents as much as for people. Registries say what exists, a validator blocks unknown components and invented tokens, and an MCP server and skills bring the system into coding agents.",
-    chips: ["65 components", "used in 80% of repositories"],
+    chips: ["65 React components", "used in 80% of repositories"],
     summary: {
       role: "Lead developer in a team of 5 at Grundfos.",
-      result: "Built from zero: 65 components, used in 80% of repositories, audited weekly across 30 UI repositories.",
+      result:
+        "Built from zero: 65 React components, used in 80% of repositories, audited weekly across 30 UI repositories.",
       stack: "React Aria, registries, a validator, an MCP server, agent skills, codemods.",
     },
     lead: "docs",
@@ -323,41 +276,38 @@ export const PROJECTS: WorkProject[] = [
     },
   },
   {
-    id: "market-view",
-    name: "Live market view",
-    kicker: "Own time · 2026",
-    body: "A live crypto market view, built to show rendering performance in a trading UI: a candlestick chart drawn by hand on canvas, an order book batched per animation frame, and Replay at 1x, 5x and 20x. The market runs in a Web Worker; the main thread only paints.",
-    chips: ["no chart library", "Web Worker", "WCAG 2.2 AA"],
-    links: [
-      { href: "https://market.marcinsieradzki.com", label: "Open the market view", primary: true },
-      { href: "https://github.com/marcin-sieradzki/live-market-view", label: "GitHub" },
-    ],
+    id: "maersk-ds",
+    name: "Maersk Design System",
+    kicker: "Maersk · 2021 to 2024",
+    body: "Framework-agnostic Lit web components from one token source for 5 brands, light and dark, 3 densities. I worked on it from its early days as its third-largest contributor, with 2,600+ commits, and I led the v1 to v2 upgrade.",
+    chips: ["70 components", "467+ repositories", "90% adoption"],
+    links: [{ href: "https://designsystem.maersk.com", label: "designsystem.maersk.com" }],
     summary: {
-      role: "Solo, with coding agents, in my own time.",
-      result: "Live at market.marcinsieradzki.com, with no chart library and its rendering performance measured.",
-      stack: "React, TypeScript, canvas, a Web Worker.",
+      role: "Senior Software Engineer at Maersk, and the system's third-largest contributor. I led the v1 to v2 upgrade.",
+      result: "70 components in 467+ UI repositories, 90% adoption, 2,600+ commits of mine.",
+      stack: "Lit web components, one token source, 5 brands, 3 densities.",
     },
-    lead: "perf",
-    sweep: { dir: "down", agent: "test" },
+    lead: "test",
+    sweep: { dir: "down", agent: "visual" },
     cursors: [
-      { agent: "perf", side: "right" },
-      { agent: "code", side: "left" },
+      { agent: "test", side: "right" },
+      { agent: "code", side: "right" },
     ],
     build: {
       n: 9,
-      color: "var(--site-color-accent-red)",
-      shell: ["wipe", 1],
-      parts: { b: ["fade", 7], k: ["fade", 2], h: ["type", 3], p: ["wipe", 4], c: ["pop", 5], x: ["slide", 6] },
+      color: "var(--site-color-accent-yellow)",
+      shell: ["wipeL", 1],
+      parts: { b: ["fade", 7], k: ["fade", 2], h: ["type", 3], p: ["wipe", 4], c: ["slideR", 5], x: ["fade", 6] },
       drag: 0,
       curs: [
         {
           show: 1,
           hide: 99,
           path: [
-            [1, "70%", "30%"],
-            [3, "46%", "20%"],
-            [5, "28%", "74%"],
-            [6, "40%", "88%"],
+            [0, "2%", "48%"],
+            [1, "97%", "48%"],
+            [5, "30%", "74%"],
+            [6, "40%", "89%"],
             [9, "56%", "calc(100% - 20px)"],
           ],
         },
@@ -365,8 +315,8 @@ export const PROJECTS: WorkProject[] = [
           show: 2,
           hide: 6,
           path: [
-            [2, "10%", "46%"],
-            [4, "60%", "52%"],
+            [2, "8%", "20%"],
+            [3, "74%", "20%"],
           ],
         },
       ],
@@ -374,66 +324,11 @@ export const PROJECTS: WorkProject[] = [
     },
   },
   {
-    id: "vml-map",
-    name: "Email marketing apps",
-    kicker: "VML MAP · 2020 to 2021",
-    body: "A set of apps for email marketing automation and observability, such as a dashboard with live campaign statistics. Built as Vue 2 micro-frontends on .NET APIs and Azure Functions.",
-    chips: ["Vue 2", "micro-frontends", ".NET APIs", "Azure Functions"],
-    summary: {
-      role: "Full-stack Developer at VML MAP. I mentored two interns.",
-      result: "Micro-frontends that each team deploys on its own, and 35% smaller bundles.",
-      stack: "Vue 2, .NET APIs, Azure Functions, WebSockets.",
-    },
-    lead: "visual",
-    sweep: { dir: "across", agent: "a11y" },
-    cursors: [
-      { agent: "visual", side: "left" },
-      { agent: "docs", side: "left" },
-      { agent: "test", side: "left" },
-    ],
-    build: {
-      n: 8,
-      color: "var(--site-color-accent-lime)",
-      shell: ["wipe", 1],
-      parts: { b: ["fade", 6], k: ["fade", 2], h: ["type", 3], p: ["fade", 4], c: ["drop", 5] },
-      drag: 0,
-      curs: [
-        {
-          show: 1,
-          hide: 99,
-          path: [
-            [0, "50%", "2%"],
-            [1, "50%", "96%"],
-            [4, "56%", "44%"],
-            [8, "48%", "calc(100% - 20px)"],
-          ],
-        },
-        {
-          show: 2,
-          hide: 6,
-          path: [
-            [2, "8%", "20%"],
-            [3, "57%", "20%"],
-          ],
-        },
-        {
-          show: 4,
-          hide: 8,
-          path: [
-            [4, "14%", "84%"],
-            [5, "30%", "86%"],
-          ],
-        },
-      ],
-      sweep: 6,
-    },
-  },
-  {
     id: "perron-mylder",
     name: "Perron + Mylder",
     kicker: "Own time · 2026",
-    body: "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder puts Copenhagen's buses, S-tog, metro and trains on one live map, and is honest about how fresh each position is. Built solo with coding agents.",
-    chips: ["54 components", "284 tokens", "open source"],
+    body: "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder is an open-source demo built on it: Copenhagen's buses, S-tog, metro and trains on one live map, honest about how fresh each position is. Built solo with coding agents.",
+    chips: ["55 components", "292 tokens", "open source"],
     links: [
       { href: "https://mylder.marcinsieradzki.com/en", label: "Open Mylder", primary: true },
       { href: "https://perron.marcinsieradzki.com/", label: "Perron docs" },
@@ -442,7 +337,7 @@ export const PROJECTS: WorkProject[] = [
     summary: {
       role: "Solo, with coding agents, in my own time.",
       result:
-        "Perron: open source, 54 components and 284 tokens. Mylder: Copenhagen's buses, S-tog, metro and trains on one live map.",
+        "Perron: open source, 55 components, 14 patterns and 292 tokens. Mylder: an open-source demo with Copenhagen's buses, S-tog, metro and trains on one live map.",
       stack: "Design tokens, an MCP server, a live map.",
     },
     lead: "capture",
@@ -522,6 +417,112 @@ export const PROJECTS: WorkProject[] = [
           path: [
             [2, "8%", "23%"],
             [3, "90%", "23%"],
+          ],
+        },
+        {
+          show: 4,
+          hide: 8,
+          path: [
+            [4, "14%", "84%"],
+            [5, "30%", "86%"],
+          ],
+        },
+      ],
+      sweep: 6,
+    },
+  },
+  {
+    id: "market-view",
+    name: "Live market view",
+    kicker: "Own time · 2026",
+    body: "A live crypto market view, built to show rendering performance in a trading UI: a candlestick chart drawn by hand on canvas, an order book batched per animation frame, and Replay at 1x, 5x and 20x. The market runs in a Web Worker; the main thread only paints.",
+    chips: ["no chart library", "Web Worker", "WCAG 2.2 AA"],
+    links: [
+      { href: "https://market.marcinsieradzki.com", label: "Open the market view", primary: true },
+      { href: "https://github.com/marcin-sieradzki/live-market-view", label: "GitHub" },
+    ],
+    summary: {
+      role: "Solo, with coding agents, in my own time.",
+      result: "Live at market.marcinsieradzki.com, with no chart library and its rendering performance measured.",
+      stack: "React, TypeScript, canvas, a Web Worker.",
+    },
+    lead: "perf",
+    sweep: { dir: "down", agent: "test" },
+    cursors: [
+      { agent: "perf", side: "right" },
+      { agent: "code", side: "left" },
+    ],
+    build: {
+      n: 9,
+      color: "var(--site-color-accent-red)",
+      shell: ["wipe", 1],
+      parts: { b: ["fade", 7], k: ["fade", 2], h: ["type", 3], p: ["wipe", 4], c: ["pop", 5], x: ["slide", 6] },
+      drag: 0,
+      curs: [
+        {
+          show: 1,
+          hide: 99,
+          path: [
+            [1, "70%", "30%"],
+            [3, "46%", "20%"],
+            [5, "28%", "74%"],
+            [6, "40%", "88%"],
+            [9, "56%", "calc(100% - 20px)"],
+          ],
+        },
+        {
+          show: 2,
+          hide: 6,
+          path: [
+            [2, "10%", "46%"],
+            [4, "60%", "52%"],
+          ],
+        },
+      ],
+      sweep: 7,
+    },
+  },
+  {
+    id: "vml-map",
+    name: "Email marketing apps",
+    kicker: "Wunderman Nordic · 2020 to 2021",
+    body: "A set of apps for email marketing automation and observability, such as a dashboard with live campaign statistics. Built as Vue 2 micro-frontends on .NET APIs and Azure Functions.",
+    chips: ["Vue 2", "micro-frontends", ".NET APIs", "Azure Functions"],
+    summary: {
+      role: "Full-stack Developer at Wunderman Nordic. I mentored two interns.",
+      result: "Micro-frontends that each team deploys on its own, and 35% smaller bundles.",
+      stack: "Vue 2, .NET APIs, Azure Functions, WebSockets.",
+    },
+    lead: "visual",
+    sweep: { dir: "across", agent: "a11y" },
+    cursors: [
+      { agent: "visual", side: "left" },
+      { agent: "docs", side: "left" },
+      { agent: "test", side: "left" },
+    ],
+    build: {
+      n: 8,
+      color: "var(--site-color-accent-lime)",
+      shell: ["wipe", 1],
+      parts: { b: ["fade", 6], k: ["fade", 2], h: ["type", 3], p: ["fade", 4], c: ["drop", 5] },
+      drag: 0,
+      curs: [
+        {
+          show: 1,
+          hide: 99,
+          path: [
+            [0, "50%", "2%"],
+            [1, "50%", "96%"],
+            [4, "56%", "44%"],
+            [8, "48%", "calc(100% - 20px)"],
+          ],
+        },
+        {
+          show: 2,
+          hide: 6,
+          path: [
+            [2, "8%", "20%"],
+            [3, "57%", "20%"],
           ],
         },
         {

@@ -70,7 +70,7 @@ export function Experience({ lang }: { lang: Locale }) {
           >
             M
           </span>
-          <span>{t("Line M · Copenhagen · 2020 to now")}</span>
+          <span>{t("Line M · Copenhagen · 2018 to now")}</span>
         </div>
       </div>
       <ol
@@ -117,7 +117,7 @@ export function Experience({ lang }: { lang: Locale }) {
               color: "var(--perron-color-text-secondary)",
             }}
           >
-            {t("Jan 2020 to Nov 2021")}
+            {t("Nov 2018 to Nov 2021")}
           </span>
           <h3
             style={{
@@ -129,10 +129,10 @@ export function Experience({ lang }: { lang: Locale }) {
               fontWeight: "700",
             }}
           >
-            VML MAP
+            Wunderman Nordic
           </h3>
           <p style={{ margin: "0", fontSize: "15.5px", fontWeight: "600", color: "var(--perron-color-text-primary)" }}>
-            Full-stack Developer
+            {t("Campaign Specialist, then Full-stack Developer from Jan 2020")}
           </p>
           <ul
             style={{
@@ -218,9 +218,13 @@ export function Experience({ lang }: { lang: Locale }) {
               color: "var(--perron-color-text-secondary)",
             }}
           >
-            <li>{t("Maersk Design System: 70 web components in 467+ repositories.")}</li>
             <li>{t("Schedules, with around a million visits a day.")}</li>
-            <li>{t("Vendor Master Data: APIs, ruleset UI and approval workflow.")}</li>
+            <li>
+              {t(
+                "Vendor Management: I led its product development and built it full stack, from PostgreSQL migrations to .NET APIs and the UI.",
+              )}
+            </li>
+            <li>{t("Maersk Design System: third-largest contributor, 70 web components in 467+ repositories.")}</li>
             <li>{t("Led technical interviews and mentored a junior developer to key contributor.")}</li>
             <li>{t("Early adopter of agentic development in a 10-person team.")}</li>
           </ul>
@@ -299,10 +303,19 @@ export function Experience({ lang }: { lang: Locale }) {
               color: "var(--perron-color-text-secondary)",
             }}
           >
-            <li>{t("Lead developer in a team of 5 on a design system built from zero.")}</li>
             <li>
               {t(
-                "GDS Studio and the software factory built for it: a spec goes in, pull requests for review come out. The Component Factory does the same for design system components.",
+                "GDS Studio, my own idea: a React, Node.js and Electron desktop app where 20 to 25 designers build working prototypes in minutes instead of hours.",
+              )}
+            </li>
+            <li>
+              {t(
+                "Lead developer in a team of 5 on the Grundfos design system, built from zero: 65 React components on React Aria, used in 80% of repositories.",
+              )}
+            </li>
+            <li>
+              {t(
+                "The software factory built for GDS Studio: a spec goes in, pull requests for review come out. The Component Factory does the same for design system components.",
               )}
             </li>
             <li>{t("Weekly design system adoption audit across 30 UI repositories, on local models.")}</li>
@@ -357,7 +370,7 @@ export function Experience({ lang }: { lang: Locale }) {
           </h3>
           <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.55", color: "var(--perron-color-text-secondary)" }}>
             {t(
-              "Open to lead, staff and senior software engineering roles where AI agents become part of how the team ships. Copenhagen or remote.",
+              "Open to senior and lead roles in frontend, full-stack and product engineering, and in AI engineering. Copenhagen or remote.",
             )}
           </p>
           <a

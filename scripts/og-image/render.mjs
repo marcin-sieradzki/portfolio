@@ -13,8 +13,8 @@ const DEST = new URL("../../public/og/", import.meta.url).pathname;
 
 /* The hero's own words in each language (the eyebrow is English on both pages). */
 const CARDS = {
-  en: { hi: "Hi, I'm Marcin.", line: "I ship software", accent: "with AI agents." },
-  pl: { hi: "Cześć, jestem Marcin.", line: "Tworzę software", accent: "z agentami AI." },
+  en: { hi: "Hi, I'm Marcin.", line: "I build apps", accent: "and design systems." },
+  pl: { hi: "Cześć, jestem Marcin.", line: "Buduję aplikacje", accent: "i design systemy." },
 };
 
 const TYPES = {
@@ -54,7 +54,7 @@ function card({ hi, line, accent }, portrait) {
     </div>
     <div style="position:absolute;left:72px;top:176px;width:680px">
       <p style="margin:0 0 26px;font:600 17px/1.3 var(--perron-font-family-body);letter-spacing:1.2px;text-transform:uppercase;
-          color:var(--perron-color-text-secondary)">Lead Software Engineer · Full-stack · AI agents &amp; design systems</p>
+          color:var(--perron-color-text-secondary)">Lead Software Engineer · Apps · Design systems · AI-native</p>
       <h1 style="margin:0;font:700 72px/1.02 var(--perron-font-family-display);letter-spacing:-0.03em">
         <span style="display:block">${hi}</span>
         <span style="display:block">${line}</span>

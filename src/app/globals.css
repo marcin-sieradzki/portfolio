@@ -404,6 +404,11 @@ html[data-motion="paused"] .cs-panel *::after {
   scrollbar-width: thin;
   scrollbar-color: var(--perron-color-border-control) transparent;
 }
+/* The drawing scrolls sideways on a narrow screen, so it takes focus and the arrow keys scroll it. */
+.cs-stage:focus-visible {
+  outline: 2px solid var(--perron-color-border-focus);
+  outline-offset: -2px;
+}
 .cs-swipe {
   display: none;
 }
@@ -498,8 +503,9 @@ html[data-motion="paused"] .cs-panel *::after {
 
   /* Contact: the email address fits on one line. */
   .ct-email {
-    padding: 0 16px !important;
-    font-size: clamp(14px, 4vw, 17px) !important;
+    max-width: 100%;
+    padding: 0 14px !important;
+    font-size: clamp(12px, 3.6vw, 17px) !important;
     gap: 8px !important;
     overflow-wrap: normal !important;
     white-space: nowrap;

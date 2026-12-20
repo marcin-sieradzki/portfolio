@@ -39,7 +39,7 @@ export function Hero({ lang }: { lang: Locale }) {
                 color: "var(--perron-color-text-secondary)",
               }}
             >
-              Lead Software Engineer · Full-stack · AI agents &amp; design systems
+              Lead Software Engineer · Apps · Design systems · AI-native
             </p>
             <h1
               style={{
@@ -52,10 +52,10 @@ export function Hero({ lang }: { lang: Locale }) {
               }}
             >
               <span style={{ display: "block" }}>{t("Hi, I'm Marcin.")}</span>
-              <span style={{ display: "block" }}>{t("I ship software")}</span>
+              <span style={{ display: "block" }}>{t("I build apps")}</span>
               <span style={{ display: "block", color: "var(--perron-color-text-success)" }}>
                 <span style={{ position: "relative", display: "inline-block" }}>
-                  {t("with AI agents.")}
+                  {t("and design systems.")}
                   <span
                     aria-hidden="true"
                     className="mv"
@@ -82,7 +82,7 @@ export function Hero({ lang }: { lang: Locale }) {
               }}
             >
               {t(
-                "I'm a lead software engineer in Copenhagen. I put AI agents into the software lifecycle and the design system, with checks and evals that make their work safe to ship.",
+                "I'm a lead software engineer in Copenhagen. I build apps and the design systems behind them, and I work AI-native, with coding agents, checks and evals in how I ship.",
               )}
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
@@ -177,7 +177,7 @@ export function Hero({ lang }: { lang: Locale }) {
               >
                 <li>Grundfos</li>
                 <li>Maersk</li>
-                <li>VML MAP</li>
+                <li>Wunderman Nordic</li>
               </ul>
             </div>
           </div>
@@ -231,7 +231,7 @@ export function Hero({ lang }: { lang: Locale }) {
             }}
           >
             <dt style={{ fontSize: "14.5px", lineHeight: "1.45", color: "var(--perron-color-text-secondary)" }}>
-              {t("UI repositories on the Maersk Design System, which I helped build from its early days")}
+              {t("visits a day on Schedules, one of the most visited pages on Maersk.com")}
             </dt>
             <dd
               style={{
@@ -241,7 +241,7 @@ export function Hero({ lang }: { lang: Locale }) {
                 fontVariantNumeric: "tabular-nums",
               }}
             >
-              467+
+              {t("~1M")}
             </dd>
           </div>
           <div
@@ -255,7 +255,7 @@ export function Hero({ lang }: { lang: Locale }) {
             }}
           >
             <dt style={{ fontSize: "14.5px", lineHeight: "1.45", color: "var(--perron-color-text-secondary)" }}>
-              {t("components in the Grundfos design system, where I'm the lead developer in a team of 5")}
+              {t("React components in the Grundfos design system, built from zero and used in 80% of repositories")}
             </dt>
             <dd
               style={{
@@ -280,7 +280,7 @@ export function Hero({ lang }: { lang: Locale }) {
             }}
           >
             <dt style={{ fontSize: "14.5px", lineHeight: "1.45", color: "var(--perron-color-text-secondary)" }}>
-              {t("components merged by my Component Factory, each in about 60 minutes")}
+              {t("prototypes made by designers in GDS Studio, the AI prototyping app I came up with")}
             </dt>
             <dd
               style={{
@@ -290,7 +290,7 @@ export function Hero({ lang }: { lang: Locale }) {
                 fontVariantNumeric: "tabular-nums",
               }}
             >
-              35
+              ~500
             </dd>
           </div>
         </dl>

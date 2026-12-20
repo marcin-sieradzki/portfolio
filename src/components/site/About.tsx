@@ -58,7 +58,20 @@ export function About({ lang }: { lang: Locale }) {
             }}
           >
             {t(
-              "I started in full-stack agency work at VML MAP, spent three years at Maersk on the design system and customer-facing products, and I'm now the lead developer in a team of 5 on the design system at Grundfos. That is where I put agents into the software lifecycle: factories that turn tickets and designs into pull requests for review, and a design system agents can build from.",
+              "I started at Wunderman Nordic, first as a campaign specialist and then as a full-stack developer. At Maersk I built Schedules, one of the most visited pages on Maersk.com, led the product development of Vendor Management and built it full stack, and was the third-largest contributor to the Maersk Design System. At Grundfos I'm the lead developer in a team of 5: we built the Grundfos design system from zero, and I came up with GDS Studio, a desktop app that turns a designer's description into a working prototype.",
+            )}
+          </p>
+          <p
+            style={{
+              margin: "0",
+              maxWidth: "640px",
+              fontSize: "16.5px",
+              lineHeight: "1.65",
+              color: "var(--perron-color-text-secondary)",
+            }}
+          >
+            {t(
+              "I work AI-native. Coding agents are part of how I ship, with the checks and evals that make their work safe: factories that turn tickets and designs into pull requests for review, and design systems agents can build from.",
             )}
           </p>
           <p
@@ -96,7 +109,7 @@ export function About({ lang }: { lang: Locale }) {
             }}
           >
             {t(
-              "A senior or lead frontend role, where the interface has to be fast, accessible and built on a design system. I like owning a product area end to end, working closely with designers, and bringing coding agents into how a team ships.",
+              "A senior or lead role in frontend, full-stack or product engineering, or in AI engineering. I like owning a product area end to end, working closely with designers on interfaces that are fast, accessible and built on a design system, and bringing coding agents into how a team ships.",
             )}
           </p>
         </div>
@@ -173,7 +186,9 @@ export function About({ lang }: { lang: Locale }) {
                 {t("Open to")}
               </dt>
               <dd style={{ margin: "0", fontSize: "17px", lineHeight: "1.4", fontWeight: "600" }}>
-                {t("Senior and lead frontend roles, in Copenhagen or remote")}
+                {t(
+                  "Senior and lead roles in frontend, full-stack, product and AI engineering, in Copenhagen or remote",
+                )}
               </dd>
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
@@ -321,6 +336,19 @@ export function About({ lang }: { lang: Locale }) {
                 }}
               >
                 C# / .NET
+              </li>
+              <li
+                style={{
+                  padding: "3px 10px",
+                  borderRadius: "var(--perron-radius-full)",
+                  font: "600 11px/1.3 var(--perron-font-family-body)",
+                  letterSpacing: "0.88px",
+                  textTransform: "uppercase",
+                  border: "1px dashed var(--perron-color-border-strong)",
+                  color: "var(--perron-color-text-primary)",
+                }}
+              >
+                PostgreSQL
               </li>
               <li
                 style={{

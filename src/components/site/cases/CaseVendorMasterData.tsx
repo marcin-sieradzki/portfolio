@@ -10,6 +10,7 @@ export function CaseVendorMasterData() {
         {/* On a narrow screen the drawing keeps a readable size and scrolls sideways. */}
         <div
           className="cs-stage"
+          tabIndex={0}
           style={{
             position: "relative",
             overflowX: "auto",
@@ -675,7 +676,7 @@ export function CaseVendorMasterData() {
               textWrap: "balance",
             }}
           >
-            Vendor Master Data
+            Vendor Management
           </h2>
           <p
             style={{
@@ -714,7 +715,7 @@ export function CaseVendorMasterData() {
                 }}
               >
                 {t(
-                  "I took what the business needed from the app, turned it into requirements, and built it: the RESTful APIs and the UI on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.",
+                  "The app for Maersk's supplier records. I led its product development and built it full stack: the PostgreSQL migrations, the .NET APIs and the UI, on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.",
                 )}
               </p>
             </section>
@@ -857,7 +858,7 @@ export function CaseVendorMasterData() {
                     </strong>
                     <span style={{ fontSize: "15px", lineHeight: "1.55", color: "var(--perron-color-text-secondary)" }}>
                       {t(
-                        "I talked with the business people about what the app had to do, turned that into requirements, and built it: the RESTful APIs, the ruleset UI and the approval workflow.",
+                        "I led the product development: I worked out with the business what the app had to do and turned it into requirements. Then I built it full stack: the PostgreSQL migrations, the RESTful .NET APIs, the ruleset UI and the approval workflow.",
                       )}
                     </span>
                   </div>
@@ -939,6 +940,19 @@ export function CaseVendorMasterData() {
                 gap: "6px",
               }}
             >
+              <li
+                style={{
+                  padding: "3px 10px",
+                  borderRadius: "var(--perron-radius-full)",
+                  font: "600 11px/1.3 var(--perron-font-family-body)",
+                  letterSpacing: "0.88px",
+                  textTransform: "uppercase",
+                  border: "1px dashed var(--perron-color-border-strong)",
+                  color: "var(--perron-color-text-primary)",
+                }}
+              >
+                PostgreSQL
+              </li>
               <li
                 style={{
                   padding: "3px 10px",

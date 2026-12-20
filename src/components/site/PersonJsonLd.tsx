@@ -9,7 +9,7 @@ export function PersonJsonLd({ lang }: { lang: Locale }) {
   const pageUrl = SITE_URL + (LOCALE_PATH[lang] === "/" ? "/" : LOCALE_PATH[lang]);
   const person = `${SITE_URL}/#person`;
   const description = t(
-    "Lead software engineer in Copenhagen. I put AI agents into the software lifecycle and the design system, with checks and evals that make their work safe to ship.",
+    "Lead software engineer in Copenhagen. I build apps and design systems, and I work AI-native, with coding agents, checks and evals in how I ship.",
   );
   const data = {
     "@context": "https://schema.org",
@@ -53,21 +53,22 @@ export function PersonJsonLd({ lang }: { lang: Locale }) {
         },
         /* The About section's toolbox. */
         knowsAbout: [
-          "AI agents",
-          "Design systems",
           "TypeScript",
           "React",
           "Vue",
-          "Lit",
-          "Web components",
-          "Electron",
           "Node.js",
           "C# / .NET",
+          "PostgreSQL",
+          "Electron",
+          "Design systems",
+          "Lit",
+          "Web components",
           "Design tokens",
           "React Aria",
           "Storybook",
           "Playwright",
           "Vitest",
+          "AI agents",
           "Claude Code",
           "Model Context Protocol",
           "Eval harnesses",

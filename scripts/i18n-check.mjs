@@ -29,7 +29,18 @@ const SAME = new Set([
   "designsystem.maersk.com",
   "maersk.com/schedules",
 ]);
-const DATA_FIELDS = new Set(["name", "kicker", "body", "label", "chips", "note", "role", "result", "stack"]);
+const DATA_FIELDS = new Set([
+  "name",
+  "kicker",
+  "body",
+  "description",
+  "label",
+  "chips",
+  "note",
+  "role",
+  "result",
+  "stack",
+]);
 const DATA_FILES = ["src/lib/works.ts", "src/components/site/cases/FactoryDrawing.tsx"];
 
 function walk(dir) {

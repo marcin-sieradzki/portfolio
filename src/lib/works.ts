@@ -57,6 +57,8 @@ export interface WorkProject {
   name: string;
   kicker: string;
   body: string;
+  /* The project page's search and share description: one or two sentences, under about 160 characters. */
+  description: string;
   chips: string[];
   links?: { href: string; label: string; primary?: boolean }[];
   /* The three lines a reader takes in first, at the top of the project: my part, what came of it, and what it is built with. */
@@ -73,6 +75,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Schedules on Maersk.com",
     kicker: "Maersk · 2021 to 2024",
     body: "One of the most visited pages on Maersk.com: routes, vessel schedules and port calls. Two brand builds, with an embeddable version of every view, and the page's first A/B experiments.",
+    description:
+      "Schedules on Maersk.com, one of its most visited pages, with around a million visits a day. Built in Vue 3 and TypeScript at Maersk.",
     chips: ["around a million visits a day", "Vue 3", "TypeScript"],
     links: [{ href: "https://www.maersk.com/schedules", label: "maersk.com/schedules" }],
     summary: {
@@ -122,6 +126,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Vendor Management",
     kicker: "Maersk · 2021 to 2024",
     body: "The app for Maersk's supplier records. I led its product development and built it full stack: the PostgreSQL migrations, the .NET APIs and the UI, on top of a ruleset engine that decides at runtime, per country and entity, which fields exist and how they validate. A delta engine shows approvers exactly what changed.",
+    description:
+      "Vendor Management, the app for Maersk's supplier records. I led its product development and built it full stack, from PostgreSQL to the UI.",
     chips: ["led product development", "full stack", "maker-checker approvals"],
     summary: {
       role: "Senior Software Engineer at Maersk. I led its product development and built it full stack.",
@@ -177,6 +183,8 @@ export const PROJECTS: WorkProject[] = [
     name: "GDS Studio",
     kicker: "Grundfos · 2025 to now",
     body: "A desktop app where a designer describes a screen and a multi-agent loop builds a working React prototype from real design system components and tokens. A blind reviewer agent that never sees the prompt checks the result. Designers refine it in a Figma-like workspace and share prototypes with clients. It also connects to the company's RAG and its customer feedback platform.",
+    description:
+      "GDS Studio, my own idea at Grundfos: a desktop app where designers describe a screen and AI agents build a working React prototype in minutes.",
     chips: ["around 500 prototypes", "20 to 25 designers", "my own idea"],
     summary: {
       role: "Lead Software Engineer at Grundfos, and my own idea.",
@@ -232,6 +240,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Grundfos design system",
     kicker: "Grundfos · Dec 2024 to now",
     body: "Built from zero on React Aria, and made for agents as much as for people. Registries say what exists, a validator blocks unknown components and invented tokens, and an MCP server and skills bring the system into coding agents.",
+    description:
+      "The Grundfos design system, built from zero on React Aria: 65 React components used in 80% of repositories, made for people and coding agents.",
     chips: ["65 React components", "used in 80% of repositories"],
     summary: {
       role: "Lead developer in a team of 5 at Grundfos.",
@@ -280,6 +290,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Maersk Design System",
     kicker: "Maersk · 2021 to 2024",
     body: "Framework-agnostic Lit web components from one token source for 5 brands, light and dark, 3 densities. I worked on it from its early days as its third-largest contributor, with 2,600+ commits, and I led the v1 to v2 upgrade.",
+    description:
+      "The Maersk Design System: 70 Lit web components in 467+ UI repositories, with 90% adoption. I was its third-largest contributor.",
     chips: ["70 components", "467+ repositories", "90% adoption"],
     links: [{ href: "https://designsystem.maersk.com", label: "designsystem.maersk.com" }],
     summary: {
@@ -328,6 +340,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Perron + Mylder",
     kicker: "Own time · 2026",
     body: "Perron is an open-source design system with an MCP server, so coding agents can read it directly. Mylder is an open-source demo built on it: Copenhagen's buses, S-tog, metro and trains on one live map, honest about how fresh each position is. Built solo with coding agents.",
+    description:
+      "Perron, my open-source design system with an MCP server, and Mylder, an open-source demo map of Copenhagen's transit built on it.",
     chips: ["55 components", "292 tokens", "open source"],
     links: [
       { href: "https://mylder.marcinsieradzki.com/en", label: "Open Mylder", primary: true },
@@ -381,6 +395,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Software factory",
     kicker: "Grundfos · 2025 to now",
     body: "Five layers of trust come first: the codebase, static analysis, verification, prose and human review. On top, a system of agents turns a spec into pull requests through three brakes. Every run ends with a triage of what went wrong, so the factory gets better over time.",
+    description:
+      "A system of agents at Grundfos that turns a spec into pull requests for review, on five layers of trust. Its Component Factory has merged 35 components.",
     chips: ["built for GDS Studio", "Component Factory: 35 merged"],
     summary: {
       role: "Lead Software Engineer at Grundfos.",
@@ -436,6 +452,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Live market view",
     kicker: "Own time · 2026",
     body: "A live crypto market view, built to show rendering performance in a trading UI: a candlestick chart drawn by hand on canvas, an order book batched per animation frame, and Replay at 1x, 5x and 20x. The market runs in a Web Worker; the main thread only paints.",
+    description:
+      "A live crypto market view: a candlestick chart drawn by hand on canvas, a live order book and Replay, with the market in a Web Worker.",
     chips: ["no chart library", "Web Worker", "WCAG 2.2 AA"],
     links: [
       { href: "https://market.marcinsieradzki.com", label: "Open the market view", primary: true },
@@ -487,6 +505,8 @@ export const PROJECTS: WorkProject[] = [
     name: "Email marketing apps",
     kicker: "Wunderman Nordic · 2020 to 2021",
     body: "A set of apps for email marketing automation and observability, such as a dashboard with live campaign statistics. Built as Vue 2 micro-frontends on .NET APIs and Azure Functions.",
+    description:
+      "Email marketing apps at Wunderman Nordic: Vue 2 micro-frontends on .NET APIs and Azure Functions, with 35% smaller bundles.",
     chips: ["Vue 2", "micro-frontends", ".NET APIs", "Azure Functions"],
     summary: {
       role: "Full-stack Developer at Wunderman Nordic. I mentored two interns.",

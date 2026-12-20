@@ -298,7 +298,7 @@ export const pl: Record<string, string> = {
   "The design system: tokens, components and patterns, with an MCP server that coding agents read directly.":
     "Design system: tokeny, komponenty i wzorce, z serwerem MCP, który agenci kodujący czytają bezpośrednio.",
   "The journey so far.": "Dotychczasowa trasa.",
-  "The man in the loop.": "Człowiek w pętli.",
+  "A product engineer at heart.": "Product engineer z zamiłowania.",
   "The most expensive layer, so it comes last. The four layers under it leave a person less to catch.":
     "Najdroższa warstwa, więc jest ostatnia. Cztery warstwy pod nią sprawiają, że człowiek ma mniej do wyłapania.",
   "The page": "Strona",
@@ -618,4 +618,23 @@ export const pl: Record<string, string> = {
   "led product development": "prowadziłem rozwój produktu",
   "I work AI-native. Coding agents are part of how I ship, with the checks and evals that make their work safe: factories that turn tickets and designs into pull requests for review, and design systems agents can build from.":
     "Pracuję AI-native. Agenci kodujący są częścią tego, jak dostarczam oprogramowanie, razem z testami i ewaluacjami, dzięki którym ich pracę można bezpiecznie wdrożyć: fabryki, które zamieniają zadania i projekty w pull requesty do review, oraz design systemy, z których agenci mogą budować.",
+  "Schedules on Maersk.com, one of its most visited pages, with around a million visits a day. Built in Vue 3 and TypeScript at Maersk.":
+    "Schedules na Maersk.com, jedna z najczęściej odwiedzanych stron, z około milionem wizyt dziennie. Zbudowane w Vue 3 i TypeScript w Maersku.",
+  "Vendor Management, the app for Maersk's supplier records. I led its product development and built it full stack, from PostgreSQL to the UI.":
+    "Vendor Management, aplikacja do danych dostawców Maerska. Prowadziłem rozwój produktu i zbudowałem ją full stack, od PostgreSQL po interfejs.",
+  "GDS Studio, my own idea at Grundfos: a desktop app where designers describe a screen and AI agents build a working React prototype in minutes.":
+    "GDS Studio, mój pomysł w Grundfosie: aplikacja desktopowa, w której projektant opisuje ekran, a agenci AI w kilka minut budują działający prototyp w React.",
+  "The Grundfos design system, built from zero on React Aria: 65 React components used in 80% of repositories, made for people and coding agents.":
+    "Design system Grundfosa, zbudowany od zera na React Aria: 65 komponentów React używanych w 80% repozytoriów, dla ludzi i agentów kodujących.",
+  "The Maersk Design System: 70 Lit web components in 467+ UI repositories, with 90% adoption. I was its third-largest contributor.":
+    "Maersk Design System: 70 web componentów w Lit w ponad 467 repozytoriach UI, z 90% wdrożenia. Byłem jego trzecim największym kontrybutorem.",
+  "Perron, my open-source design system with an MCP server, and Mylder, an open-source demo map of Copenhagen's transit built on it.":
+    "Perron, mój design system open source z serwerem MCP, i Mylder, zbudowane na nim demo open source z mapą transportu Kopenhagi.",
+  "A system of agents at Grundfos that turns a spec into pull requests for review, on five layers of trust. Its Component Factory has merged 35 components.":
+    "System agentów w Grundfosie, który na pięciu warstwach zaufania zamienia specyfikację w pull requesty do review. Component Factory scaliła już 35 komponentów.",
+  "A live crypto market view: a candlestick chart drawn by hand on canvas, a live order book and Replay, with the market in a Web Worker.":
+    "Widok rynku kryptowalut na żywo: wykres świecowy rysowany ręcznie na canvasie, arkusz zleceń na żywo i powtórka, a rynek działa w Web Workerze.",
+  "Email marketing apps at Wunderman Nordic: Vue 2 micro-frontends on .NET APIs and Azure Functions, with 35% smaller bundles.":
+    "Aplikacje do e-mail marketingu w Wunderman Nordic: mikrofrontendy w Vue 2 na API w .NET i Azure Functions, z bundle mniejszymi o 35%.",
+  Menu: "Menu",
 };

@@ -556,3 +556,54 @@ html[data-motion="paused"] .cs-panel *::after {
     transition: none;
   }
 }
+
+/* ---------- Menu button and panel (NavMenu.tsx) ---------- */
+/* Wide screens: no button, and the panel adds no box, so the nav sits in the header row. */
+.nav-menu-btn {
+  display: none;
+}
+.nav-panel {
+  display: contents;
+}
+@media (max-width: 860px) {
+  .nav-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--perron-color-border-strong);
+    border-radius: var(--perron-radius-md);
+    background: none;
+    color: var(--perron-color-text-primary);
+    cursor: pointer;
+  }
+  .nav-menu-btn:focus-visible {
+    outline: 2px solid var(--perron-color-border-focus);
+    outline-offset: 2px;
+  }
+  .nav-panel {
+    display: none;
+    flex-basis: 100%;
+  }
+  .nav-panel[data-open] {
+    display: block;
+  }
+  /* Open: one link per row, the three icon buttons side by side, and Get in touch across the bottom. */
+  .nav-panel > nav {
+    gap: 8px 12px !important;
+    padding: 8px 0 4px;
+    border-top: 1px solid var(--perron-color-border-subtle);
+    font-size: 17px !important;
+  }
+  .nav-panel > nav > a:not(.nav-icon) {
+    flex-basis: 100%;
+  }
+  .nav-panel > nav > a:last-child {
+    justify-content: center;
+    margin-top: 4px;
+  }
+}

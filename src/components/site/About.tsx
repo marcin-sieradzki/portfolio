@@ -33,7 +33,7 @@ export function About({ lang }: { lang: Locale }) {
               textWrap: "balance",
             }}
           >
-            {t("The man in the loop.")}
+            {t("A product engineer at heart.")}
           </h2>
           <p
             style={{

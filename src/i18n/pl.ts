@@ -638,4 +638,5 @@ export const pl: Record<string, string> = {
   "Open to work · Copenhagen or remote": "Otwarty na oferty · Kopenhaga albo zdalnie",
   "Senior and lead roles in frontend, full-stack, product and AI engineering.":
     "Role senior i lead we frontendzie, full-stacku, product i AI engineeringu.",
+  "I can also audit your design system": "Mogę też zrobić audyt twojego design systemu",
 };

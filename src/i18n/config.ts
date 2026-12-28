@@ -26,3 +26,6 @@ export function workPath(lang: Locale, id: string) {
 }
 
 export const LINKEDIN_URL = "https://www.linkedin.com/in/marcin-sieradzki-5a9774150/";
+
+/* Marcin's design system consulting site. */
+export const CONSULTING_URL = "https://moneo.systems";

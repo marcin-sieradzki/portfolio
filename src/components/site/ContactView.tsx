@@ -123,7 +123,7 @@ export function ContactView({ v }: { v: ContactVals }) {
             </div>
             <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.5", fontWeight: "600" }}>
               <a href={CONSULTING_URL} style={{ textDecoration: "none" }}>
-                <span style={{ textDecoration: "underline" }}>{t("I can also audit your design system")}</span>
+                <span style={{ textDecoration: "underline" }}>{t("I'm happy to audit your design system")}</span>
                 {/* The no-break space keeps the arrow on the same line as the last word. */}
                 {"\u00a0"}
                 <svg

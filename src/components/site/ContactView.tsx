@@ -5,7 +5,7 @@ import portrait from "@/assets/marcin-480.webp";
 import type { ContactVals } from "./Contact";
 import { MotionToggle } from "./MotionToggle";
 import { useT } from "@/i18n/LocaleProvider";
-import { LINKEDIN_URL } from "@/i18n/config";
+import { CONSULTING_URL, LINKEDIN_URL } from "@/i18n/config";
 
 export function ContactView({ v }: { v: ContactVals }) {
   const t = useT();
@@ -121,6 +121,26 @@ export function ContactView({ v }: { v: ContactVals }) {
                 {t("Senior and lead roles in frontend, full-stack, product and AI engineering.")}
               </p>
             </div>
+            <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.5", fontWeight: "600" }}>
+              <a href={CONSULTING_URL} style={{ textDecoration: "none" }}>
+                <span style={{ textDecoration: "underline" }}>{t("I can also audit your design system")}</span>
+                {/* The no-break space keeps the arrow on the same line as the last word. */}
+                {"\u00a0"}
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 11l6-6M6 5h5v5" />
+                </svg>
+              </a>
+            </p>
           </div>
           <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "8px" }}>
             <a
